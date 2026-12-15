@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
 <head>
@@ -6,7 +7,7 @@
     <title>Muhammad Ibnu Sabil — Portofolio & Curriculum Vitae</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Inter Font as Fallback for Apple San Francisco -->
+    <!-- Inter Font sebagai fallback Apple San Francisco -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -27,58 +28,64 @@
 
     <style>
         /* =========================================================
-           iOS 26 LIQUID GLASS DESIGN SYSTEM
+           iOS 26 LIQUID GLASS DESIGN SYSTEM (AUTHENTIC & NATURAL)
            ========================================================= */
         :root {
-            /* Day Mist (iOS 26 Reference Wallpaper Palette) */
+            /* Day Mist — Soft Slate Blue & Warm Natural Diffusion */
             --bg-base: #9CB0C2;
-            --bg-grad-1: rgba(143, 165, 184, 0.95);
-            --bg-grad-2: rgba(184, 199, 212, 0.92);
-            --bg-grad-3: rgba(163, 183, 199, 0.90);
-            --warm-bias: rgba(213, 184, 170, 0.58);
-            --sky-bias: rgba(132, 169, 196, 0.52);
+            --bg-grad-1: rgba(143, 165, 184, 0.96);
+            --bg-grad-2: rgba(184, 199, 212, 0.93);
+            --bg-grad-3: rgba(163, 183, 199, 0.91);
+            --warm-bias: rgba(213, 184, 170, 0.56);
+            --sky-bias: rgba(132, 169, 196, 0.50);
 
             --glass-bg: rgba(255, 255, 255, 0.28);
-            --glass-bg-elevated: rgba(255, 255, 255, 0.38);
+            --glass-bg-elevated: rgba(255, 255, 255, 0.40);
             --glass-bg-subtle: rgba(255, 255, 255, 0.18);
-            --glass-border: rgba(255, 255, 255, 0.52);
-            --glass-inner-top: rgba(255, 255, 255, 0.72);
-            --glass-shadow: 0 12px 32px rgba(28, 42, 56, 0.09);
-            --glass-shadow-hover: 0 18px 40px rgba(28, 42, 56, 0.14);
+            --glass-border: rgba(255, 255, 255, 0.54);
+            --glass-inner-top: rgba(255, 255, 255, 0.74);
+            --glass-shadow: 0 12px 32px rgba(24, 36, 48, 0.09);
+            --glass-shadow-hover: 0 18px 42px rgba(24, 36, 48, 0.14);
 
-            --ink-primary: #16202A;
-            --ink-secondary: #344454;
-            --ink-muted: #4E6072;
-            --accent-pill: #1C2B3A;
+            --ink-primary: #151F28;
+            --ink-secondary: #334353;
+            --ink-muted: #4D5F71;
+            --accent-pill: #1A2836;
             --accent-pill-text: #FFFFFF;
-            --badge-bg: rgba(255, 255, 255, 0.42);
-            --divider-color: rgba(22, 32, 42, 0.10);
+            --badge-bg: rgba(255, 255, 255, 0.44);
+            --divider-color: rgba(21, 31, 40, 0.10);
+            --eq-bar-color: #1A2836;
+            --progress-track: rgba(21, 31, 40, 0.14);
+            --progress-fill: #1A2836;
         }
 
         body.theme-dusk {
-            /* Dusk Slate (Natural, Calm Low-Light Atmosphere — Zero Neon) */
+            /* Dusk Slate — Low-Light Atmospheric Slate (Zero AI-Slop Neon) */
             --bg-base: #364554;
             --bg-grad-1: rgba(46, 60, 74, 0.96);
             --bg-grad-2: rgba(66, 83, 99, 0.94);
             --bg-grad-3: rgba(52, 68, 84, 0.94);
-            --warm-bias: rgba(145, 118, 108, 0.34);
+            --warm-bias: rgba(148, 121, 111, 0.34);
             --sky-bias: rgba(84, 112, 136, 0.38);
 
             --glass-bg: rgba(255, 255, 255, 0.12);
-            --glass-bg-elevated: rgba(255, 255, 255, 0.17);
+            --glass-bg-elevated: rgba(255, 255, 255, 0.18);
             --glass-bg-subtle: rgba(255, 255, 255, 0.08);
-            --glass-border: rgba(255, 255, 255, 0.24);
-            --glass-inner-top: rgba(255, 255, 255, 0.35);
-            --glass-shadow: 0 14px 36px rgba(10, 16, 24, 0.24);
-            --glass-shadow-hover: 0 20px 44px rgba(10, 16, 24, 0.32);
+            --glass-border: rgba(255, 255, 255, 0.25);
+            --glass-inner-top: rgba(255, 255, 255, 0.36);
+            --glass-shadow: 0 14px 36px rgba(10, 16, 24, 0.25);
+            --glass-shadow-hover: 0 20px 44px rgba(10, 16, 24, 0.34);
 
             --ink-primary: #F4F7FA;
             --ink-secondary: #D4DFE9;
             --ink-muted: #B0C0CF;
             --accent-pill: #F4F7FA;
-            --accent-pill-text: #16202A;
+            --accent-pill-text: #151F28;
             --badge-bg: rgba(255, 255, 255, 0.14);
             --divider-color: rgba(255, 255, 255, 0.14);
+            --eq-bar-color: #F4F7FA;
+            --progress-track: rgba(255, 255, 255, 0.20);
+            --progress-fill: #F4F7FA;
         }
 
         body {
@@ -91,20 +98,20 @@
             overflow-x: hidden;
         }
 
-        /* iOS 26 Atmospheric Wallpaper Canvas */
+        /* iOS 26 Soft Atmospheric Wallpaper Canvas */
         .ios-wallpaper {
             position: fixed;
             inset: 0;
             z-index: 0;
             pointer-events: none;
             background:
-                radial-gradient(circle at 76% 24%, var(--warm-bias) 0%, transparent 46%),
-                radial-gradient(circle at 22% 18%, var(--sky-bias) 0%, transparent 52%),
+                radial-gradient(circle at 78% 22%, var(--warm-bias) 0%, transparent 46%),
+                radial-gradient(circle at 20% 18%, var(--sky-bias) 0%, transparent 52%),
                 linear-gradient(155deg, var(--bg-grad-1) 0%, var(--bg-grad-2) 52%, var(--bg-grad-3) 100%);
             transition: background 0.5s ease;
         }
 
-        /* Subtle Optical Refraction Halo (Like the Reference Image Ring) */
+        /* Subtle Optical Refraction Halo */
         .optical-refraction-halo {
             position: fixed;
             top: 8%;
@@ -118,7 +125,7 @@
             background: radial-gradient(
                 circle,
                 transparent 56%,
-                rgba(255, 255, 255, 0.11) 60%,
+                rgba(255, 255, 255, 0.12) 60%,
                 rgba(222, 198, 186, 0.10) 62.5%,
                 rgba(176, 206, 226, 0.10) 65%,
                 transparent 70%
@@ -130,22 +137,24 @@
         /* True iOS 26 Translucent Frost Glass */
         .liquid-glass {
             background: var(--glass-bg);
-            backdrop-filter: blur(28px) saturate(140%);
-            -webkit-backdrop-filter: blur(28px) saturate(140%);
+            backdrop-filter: blur(28px) saturate(145%);
+            -webkit-backdrop-filter: blur(28px) saturate(145%);
             border: 1px solid var(--glass-border);
             box-shadow:
                 inset 0 1px 1px var(--glass-inner-top),
+                inset 1px 0 0.5px rgba(255, 255, 255, 0.32),
                 var(--glass-shadow);
             transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, transform 0.25s ease;
         }
 
         .liquid-glass-elevated {
             background: var(--glass-bg-elevated);
-            backdrop-filter: blur(32px) saturate(145%);
-            -webkit-backdrop-filter: blur(32px) saturate(145%);
+            backdrop-filter: blur(32px) saturate(150%);
+            -webkit-backdrop-filter: blur(32px) saturate(150%);
             border: 1px solid var(--glass-border);
             box-shadow:
-                inset 0 1px 1px var(--glass-inner-top),
+                inset 0 1px 1.2px var(--glass-inner-top),
+                inset 1px 0 0.5px rgba(255, 255, 255, 0.36),
                 var(--glass-shadow);
         }
 
@@ -173,12 +182,15 @@
         .btn-solid-ink {
             background-color: var(--accent-pill);
             color: var(--accent-pill-text);
-            box-shadow: 0 6px 18px rgba(22, 32, 42, 0.14);
-            transition: opacity 0.2s ease, transform 0.2s ease;
+            box-shadow: 0 6px 18px rgba(21, 31, 40, 0.14);
+            transition: opacity 0.2s ease, transform 0.18s ease;
         }
         .btn-solid-ink:hover {
             opacity: 0.92;
             transform: translateY(-1px);
+        }
+        .btn-solid-ink:active {
+            transform: scale(0.96);
         }
 
         .glass-badge {
@@ -188,19 +200,56 @@
         }
 
         /* =========================================================
+           iOS 26 FLOATING MUSIC PILL & EQUALIZER ANIMATION
+           ========================================================= */
+        .eq-bar {
+            width: 2.5px;
+            border-radius: 9999px;
+            background-color: var(--eq-bar-color);
+            height: 4px;
+            transition: height 0.25s ease;
+        }
+
+        .music-playing .eq-bar:nth-child(1) {
+            animation: eqPulse 0.95s ease-in-out infinite alternate;
+        }
+        .music-playing .eq-bar:nth-child(2) {
+            animation: eqPulse 0.70s ease-in-out 0.18s infinite alternate;
+        }
+        .music-playing .eq-bar:nth-child(3) {
+            animation: eqPulse 1.05s ease-in-out 0.32s infinite alternate;
+        }
+        .music-playing .eq-bar:nth-child(4) {
+            animation: eqPulse 0.80s ease-in-out 0.10s infinite alternate;
+        }
+
+        @keyframes eqPulse {
+            0% { height: 4px; }
+            100% { height: 15px; }
+        }
+
+        .music-progress-track {
+            background-color: var(--progress-track);
+        }
+        .music-progress-fill {
+            background-color: var(--progress-fill);
+        }
+
+        /* =========================================================
            CLEAN A4 PRINT STYLESHEET FOR CV PDF EXPORT
            ========================================================= */
         @media print {
             @page {
                 size: A4 portrait;
-                margin: 14mm 16mm;
+                margin: 13mm 15mm;
             }
 
             body {
                 background: #FFFFFF !important;
                 color: #111827 !important;
-                font-size: 10.5pt !important;
-                line-height: 1.45 !important;
+                font-size: 10pt !important;
+                line-height: 1.42 !important;
+                padding-bottom: 0 !important;
             }
 
             .ios-wallpaper,
@@ -213,6 +262,7 @@
             footer,
             #projectModal,
             #toastNotification,
+            #floatingMusicPill,
             .no-print {
                 display: none !important;
             }
@@ -260,7 +310,10 @@
         }
     </style>
 </head>
-<body class="selection:bg-slate-800 selection:text-white">
+<body class="selection:bg-slate-800 selection:text-white pb-24 sm:pb-24">
+
+    <!-- Hidden Audio Element (Sesuai permintaan: src="Bgm.mp3") -->
+    <audio id="bgm-audio" src="Bgm.mp3" preload="metadata" loop></audio>
 
     <!-- iOS 26 Soft Atmospheric Wallpaper & Optical Refraction Ring -->
     <div class="ios-wallpaper"></div>
@@ -282,14 +335,14 @@
 
             <!-- Center Desktop Links -->
             <nav class="hidden lg:flex items-center gap-1">
-                <a href="#ringkasan" class="px-3.5 py-1.5 rounded-full text-xs font-medium text-ink-secondary hover:text-ink-primary hover:bg-white/25 transition-colors" data-i18n="nav_summary">Ringkasan</a>
-                <a href="#karya" class="px-3.5 py-1.5 rounded-full text-xs font-medium text-ink-secondary hover:text-ink-primary hover:bg-white/25 transition-colors" data-i18n="nav_works">Karya & Proyek</a>
-                <a href="#cv" class="px-3.5 py-1.5 rounded-full text-xs font-medium text-ink-secondary hover:text-ink-primary hover:bg-white/25 transition-colors" data-i18n="nav_cv">Curriculum Vitae (CV)</a>
-                <a href="#riset" class="px-3.5 py-1.5 rounded-full text-xs font-medium text-ink-secondary hover:text-ink-primary hover:bg-white/25 transition-colors" data-i18n="nav_research">Riset & Publikasi</a>
-                <a href="#kontak" class="px-3.5 py-1.5 rounded-full text-xs font-medium text-ink-secondary hover:text-ink-primary hover:bg-white/25 transition-colors" data-i18n="nav_contact">Kontak</a>
+                <a href="#ringkasan" class="px-3.5 py-1.5 rounded-full text-xs font-medium text-ink-secondary hover:text-ink-primary hover:bg-white/25 transition-colors">Ringkasan</a>
+                <a href="#karya" class="px-3.5 py-1.5 rounded-full text-xs font-medium text-ink-secondary hover:text-ink-primary hover:bg-white/25 transition-colors">Karya & Proyek</a>
+                <a href="#cv" class="px-3.5 py-1.5 rounded-full text-xs font-medium text-ink-secondary hover:text-ink-primary hover:bg-white/25 transition-colors">Curriculum Vitae (CV)</a>
+                <a href="#riset" class="px-3.5 py-1.5 rounded-full text-xs font-medium text-ink-secondary hover:text-ink-primary hover:bg-white/25 transition-colors">Riset & Publikasi</a>
+                <a href="#kontak" class="px-3.5 py-1.5 rounded-full text-xs font-medium text-ink-secondary hover:text-ink-primary hover:bg-white/25 transition-colors">Kontak</a>
             </nav>
 
-            <!-- Right Controls: Theme Toggle, Language Switcher, Print CV -->
+            <!-- Right Controls: Theme Toggle & Print CV -->
             <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
                 <!-- Day Mist / Dusk Slate Toggle -->
                 <button onclick="toggleTheme()" id="themeBtn" class="px-2.5 sm:px-3 py-1.5 rounded-full glass-badge text-xs font-medium flex items-center gap-1.5 hover:bg-white/40 transition-colors cursor-pointer" title="Ubah Suasana Cahaya">
@@ -297,15 +350,10 @@
                     <span id="themeLabel" class="hidden sm:inline">Day Mist</span>
                 </button>
 
-                <!-- ID / EN Switcher -->
-                <button onclick="toggleLang()" class="px-2.5 py-1.5 rounded-full glass-badge text-xs font-semibold hover:bg-white/40 transition-colors cursor-pointer">
-                    <span id="langLabel">ID</span>
-                </button>
-
                 <!-- Quick Print / Save PDF CV -->
                 <button onclick="printCV()" class="btn-solid-ink px-3 sm:px-3.5 py-1.5 rounded-full text-xs font-medium flex items-center gap-1.5 cursor-pointer">
                     <i data-lucide="printer" class="w-3.5 h-3.5"></i>
-                    <span class="hidden sm:inline" data-i18n="nav_print">Cetak / PDF CV</span>
+                    <span class="hidden sm:inline">Cetak / PDF CV</span>
                 </button>
 
                 <!-- Mobile Drawer Toggle -->
@@ -317,18 +365,18 @@
 
         <!-- Mobile Dropdown Glass Menu -->
         <div id="mobileNavMenu" class="hidden lg:hidden max-w-6xl mx-auto mt-2 liquid-glass-elevated rounded-3xl p-3 space-y-1">
-            <a href="#ringkasan" onclick="closeMobileNav()" class="block px-4 py-2.5 rounded-2xl text-sm font-medium text-ink-primary hover:bg-white/25" data-i18n="nav_summary">Ringkasan</a>
-            <a href="#karya" onclick="closeMobileNav()" class="block px-4 py-2.5 rounded-2xl text-sm font-medium text-ink-primary hover:bg-white/25" data-i18n="nav_works">Karya & Proyek</a>
-            <a href="#cv" onclick="closeMobileNav()" class="block px-4 py-2.5 rounded-2xl text-sm font-medium text-ink-primary hover:bg-white/25" data-i18n="nav_cv">Curriculum Vitae (CV)</a>
-            <a href="#riset" onclick="closeMobileNav()" class="block px-4 py-2.5 rounded-2xl text-sm font-medium text-ink-primary hover:bg-white/25" data-i18n="nav_research">Riset & Publikasi</a>
-            <a href="#kontak" onclick="closeMobileNav()" class="block px-4 py-2.5 rounded-2xl text-sm font-medium text-ink-primary hover:bg-white/25" data-i18n="nav_contact">Kontak</a>
+            <a href="#ringkasan" onclick="closeMobileNav()" class="block px-4 py-2.5 rounded-2xl text-sm font-medium text-ink-primary hover:bg-white/25">Ringkasan</a>
+            <a href="#karya" onclick="closeMobileNav()" class="block px-4 py-2.5 rounded-2xl text-sm font-medium text-ink-primary hover:bg-white/25">Karya & Proyek</a>
+            <a href="#cv" onclick="closeMobileNav()" class="block px-4 py-2.5 rounded-2xl text-sm font-medium text-ink-primary hover:bg-white/25">Curriculum Vitae (CV)</a>
+            <a href="#riset" onclick="closeMobileNav()" class="block px-4 py-2.5 rounded-2xl text-sm font-medium text-ink-primary hover:bg-white/25">Riset & Publikasi</a>
+            <a href="#kontak" onclick="closeMobileNav()" class="block px-4 py-2.5 rounded-2xl text-sm font-medium text-ink-primary hover:bg-white/25">Kontak</a>
         </div>
     </header>
 
     <main class="relative z-10">
 
         <!-- 2. HERO SECTION (iOS 26 LOCKSCREEN & WIDGET ARCHITECTURE) -->
-        <section id="ringkasan" class="pt-28 sm:pt-36 pb-14 sm:pb-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <section id="ringkasan" class="pt-28 sm:pt-36 pb-12 sm:pb-18 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
             <div class="grid lg:grid-cols-12 gap-6 items-stretch">
 
                 <!-- Left Intro Glass Panel (7 Cols) -->
@@ -337,7 +385,7 @@
                         <!-- Status Pill -->
                         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-badge text-xs font-medium text-ink-secondary">
                             <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
-                            <span data-i18n="hero_pill">Lulusan S-1 Matematika (2026) • Terbuka untuk Peluang Kerja & Kolaborasi</span>
+                            <span>Lulusan S-1 Matematika (2026) • Siap Bekerja & Berkolaborasi</span>
                         </div>
 
                         <!-- Clean Apple-Style Typography -->
@@ -345,14 +393,14 @@
                             <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-ink-primary leading-[1.12]">
                                 Muhammad Ibnu Sabil
                             </h1>
-                            <p class="text-base sm:text-lg font-medium text-ink-secondary" data-i18n="hero_subtitle">
-                                Sarjana Matematika (S.Mat) • Kreator Digital & Pembangun Sistem Virtual
+                            <p class="text-base sm:text-lg font-medium text-ink-secondary">
+                                S.Mat — Lulusan S-1 Matematika Universitas Islam As-Syafi'iyah • Kreator Digital & Pengembang Sistem Virtual
                             </p>
                         </div>
 
-                        <!-- Grounded, Honest Bio -->
-                        <p class="text-sm sm:text-base text-ink-secondary leading-relaxed" data-i18n="hero_bio">
-                            Lulusan S-1 Matematika dari Universitas Islam As-Syafi'iyah (2026) yang memadukan analisis kuantitatif dengan praktik pengembangan perangkat lunak berbasis <em>AI-assisted engineering</em>. Aktif membangun lingkungan sosial interaktif di Roblox, utilitas desktop Windows, pipeline animasi video terprogram, serta riset perilaku komunitas virtual.
+                        <!-- Grounded Bio -->
+                        <p class="text-sm sm:text-base text-ink-secondary leading-relaxed">
+                            Lahir di Jakarta Timur (31 Mei 2003), memadukan ketelitian analisis kuantitatif dari studi Matematika (2022–2026) dengan pengembangan perangkat lunak praktis berbasis <em>AI-assisted engineering</em>. Berpengalaman membangun lingkungan komunitas virtual Roblox, utilitas desktop Windows, pipeline animasi video terprogram, serta riset statistik perilaku komunitas digital.
                         </p>
                     </div>
 
@@ -360,10 +408,10 @@
                     <div class="flex flex-wrap items-center gap-3 pt-2">
                         <a href="#cv" class="btn-solid-ink px-6 py-3 rounded-2xl text-sm font-semibold flex items-center gap-2">
                             <i data-lucide="file-text" class="w-4 h-4"></i>
-                            <span data-i18n="btn_view_cv">Lihat CV Lengkap</span>
+                            <span>Lihat CV Lengkap</span>
                         </a>
                         <a href="#karya" class="px-6 py-3 rounded-2xl glass-badge hover:bg-white/45 text-sm font-semibold text-ink-primary flex items-center gap-2 transition-colors">
-                            <span data-i18n="btn_explore_works">Eksplor 10 Karya</span>
+                            <span>Eksplor 10 Karya</span>
                             <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
                         </a>
                     </div>
@@ -372,44 +420,51 @@
                 <!-- Right Bento Widgets (iOS 26 Lockscreen Widget Grid - 5 Cols) -->
                 <div class="lg:col-span-5 grid grid-cols-2 gap-4">
 
-                    <!-- Widget 1: Status & Location (Like Weather Widget in Reference) -->
-                    <div class="liquid-glass rounded-[1.75rem] p-5 flex flex-col justify-between min-h-[156px]">
+                    <!-- Widget 1: Proyek & Utilitas -->
+                    <div class="liquid-glass rounded-[1.75rem] p-5 flex flex-col justify-between min-h-[146px]">
                         <div class="flex items-center justify-between text-ink-muted">
-                            <span class="text-xs font-medium" data-i18n="w1_label">Domisili & Status</span>
-                            <i data-lucide="map-pin" class="w-4 h-4 text-ink-primary"></i>
-                        </div>
-                        <div class="mt-3">
-                            <div class="text-lg sm:text-xl font-bold text-ink-primary leading-tight">Jakarta Timur</div>
-                            <div class="text-xs text-ink-secondary mt-1" data-i18n="w1_sub">S-1 Matematika • 2026</div>
-                        </div>
-                    </div>
-
-                    <!-- Widget 2: Works Counter -->
-                    <div class="liquid-glass rounded-[1.75rem] p-5 flex flex-col justify-between min-h-[156px]">
-                        <div class="flex items-center justify-between text-ink-muted">
-                            <span class="text-xs font-medium" data-i18n="w2_label">Portofolio</span>
+                            <span class="text-xs font-medium">Portofolio</span>
                             <i data-lucide="layers" class="w-4 h-4 text-ink-primary"></i>
                         </div>
                         <div class="mt-3">
                             <div class="text-3xl font-bold text-ink-primary tracking-tight">10+</div>
-                            <div class="text-xs text-ink-secondary mt-1" data-i18n="w2_sub">Proyek & Sistem Terbangun</div>
+                            <div class="text-xs text-ink-secondary mt-1">Proyek & Utilitas</div>
                         </div>
                     </div>
 
-                    <!-- Widget 3: Core Focus Wide Widget (Span 2 Cols) -->
-                    <div class="col-span-2 liquid-glass rounded-[1.75rem] p-5 sm:p-6 flex flex-col justify-between space-y-4">
-                        <div class="flex items-center justify-between">
-                            <span class="text-xs font-semibold uppercase tracking-wider text-ink-muted" data-i18n="w3_label">Fokus & Kompetensi Utama</span>
-                            <i data-lucide="compass" class="w-4 h-4 text-ink-primary"></i>
+                    <!-- Widget 2: Kelulusan -->
+                    <div class="liquid-glass rounded-[1.75rem] p-5 flex flex-col justify-between min-h-[146px]">
+                        <div class="flex items-center justify-between text-ink-muted">
+                            <span class="text-xs font-medium">Akademik</span>
+                            <i data-lucide="graduation-cap" class="w-4 h-4 text-ink-primary"></i>
                         </div>
-                        <p class="text-sm font-medium text-ink-primary leading-snug" data-i18n="w3_text">
-                            Analisis Data Kuantitatif (Statistik Non-Parametrik), Pengembangan Sistem Luau/Roblox, Utilitas Python & Windows, serta Pipeline Video Remotion.
-                        </p>
-                        <div class="flex flex-wrap gap-1.5 pt-1">
-                            <span class="px-2.5 py-1 rounded-full glass-badge text-[11px] font-medium">Kruskal-Wallis</span>
-                            <span class="px-2.5 py-1 rounded-full glass-badge text-[11px] font-medium">Roblox Luau</span>
-                            <span class="px-2.5 py-1 rounded-full glass-badge text-[11px] font-medium">Python & FFmpeg</span>
-                            <span class="px-2.5 py-1 rounded-full glass-badge text-[11px] font-medium">AI-Assisted Workflow</span>
+                        <div class="mt-3">
+                            <div class="text-3xl font-bold text-ink-primary tracking-tight">2026</div>
+                            <div class="text-xs text-ink-secondary mt-1">Lulusan S-1 Matematika</div>
+                        </div>
+                    </div>
+
+                    <!-- Widget 3: Riset Kuantitatif -->
+                    <div class="liquid-glass rounded-[1.75rem] p-5 flex flex-col justify-between min-h-[146px]">
+                        <div class="flex items-center justify-between text-ink-muted">
+                            <span class="text-xs font-medium">Riset Skripsi</span>
+                            <i data-lucide="sigma" class="w-4 h-4 text-ink-primary"></i>
+                        </div>
+                        <div class="mt-3">
+                            <div class="text-2xl sm:text-3xl font-bold text-ink-primary tracking-tight">61</div>
+                            <div class="text-xs text-ink-secondary mt-1">Responden Uji Kruskal-Wallis</div>
+                        </div>
+                    </div>
+
+                    <!-- Widget 4: Multi-Stack -->
+                    <div class="liquid-glass rounded-[1.75rem] p-5 flex flex-col justify-between min-h-[146px]">
+                        <div class="flex items-center justify-between text-ink-muted">
+                            <span class="text-xs font-medium">Multi-Stack</span>
+                            <i data-lucide="terminal" class="w-4 h-4 text-ink-primary"></i>
+                        </div>
+                        <div class="mt-3">
+                            <div class="text-sm sm:text-base font-bold text-ink-primary leading-snug">Luau · Python · JS/TS</div>
+                            <div class="text-xs text-ink-secondary mt-1">AI-Assisted Workflow</div>
                         </div>
                     </div>
 
@@ -417,34 +472,34 @@
             </div>
         </section>
 
-        <!-- 3. PORTFOLIO & PROJECTS SHOWCASE (10 REAL WORKS) -->
+        <!-- 3. KARYA & PROYEK TERPILIH (10 KARYA NYATA) -->
         <section id="karya" class="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
             <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
                 <div>
-                    <span class="text-xs font-semibold uppercase tracking-wider text-ink-muted block mb-1" data-i18n="works_eyebrow">Rekam Jejak Karya</span>
-                    <h2 class="text-2xl sm:text-3xl font-bold text-ink-primary tracking-tight" data-i18n="works_title">Karya & Proyek Terpilih</h2>
+                    <span class="text-xs font-semibold uppercase tracking-wider text-ink-muted block mb-1">Rekam Jejak Karya</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-ink-primary tracking-tight">Karya & Proyek Terpilih</h2>
                 </div>
-                <p class="text-xs sm:text-sm text-ink-secondary max-w-md" data-i18n="works_subtitle">
-                    Klik kartu proyek mana pun untuk melihat latar belakang, fitur utama, dan pendekatan teknis yang digunakan.
+                <p class="text-xs sm:text-sm text-ink-secondary max-w-md">
+                    Klik kartu proyek mana pun untuk membaca latar belakang, fitur utama, dan teknologi yang digunakan.
                 </p>
             </div>
 
             <!-- Glass Filter Pills -->
             <div class="flex flex-wrap items-center gap-2 mb-8" id="filterBar">
-                <button onclick="filterWorks('all')" data-filter="all" class="filter-btn btn-solid-ink px-4 py-2 rounded-full text-xs font-semibold cursor-pointer" data-i18n="cat_all">
+                <button onclick="filterWorks('all')" data-filter="all" class="filter-btn btn-solid-ink px-4 py-2 rounded-full text-xs font-semibold cursor-pointer">
                     Semua (10)
                 </button>
-                <button onclick="filterWorks('roblox')" data-filter="roblox" class="filter-btn liquid-glass px-4 py-2 rounded-full text-xs font-medium text-ink-primary hover:bg-white/40 cursor-pointer" data-i18n="cat_roblox">
-                    Roblox & Komunitas
+                <button onclick="filterWorks('desktop')" data-filter="desktop" class="filter-btn liquid-glass px-4 py-2 rounded-full text-xs font-medium text-ink-primary hover:bg-white/40 cursor-pointer">
+                    Aplikasi & Desktop
                 </button>
-                <button onclick="filterWorks('desktop')" data-filter="desktop" class="filter-btn liquid-glass px-4 py-2 rounded-full text-xs font-medium text-ink-primary hover:bg-white/40 cursor-pointer" data-i18n="cat_desktop">
-                    Aplikasi & Otomasi
-                </button>
-                <button onclick="filterWorks('video')" data-filter="video" class="filter-btn liquid-glass px-4 py-2 rounded-full text-xs font-medium text-ink-primary hover:bg-white/40 cursor-pointer" data-i18n="cat_video">
+                <button onclick="filterWorks('video')" data-filter="video" class="filter-btn liquid-glass px-4 py-2 rounded-full text-xs font-medium text-ink-primary hover:bg-white/40 cursor-pointer">
                     Video & Motion
                 </button>
-                <button onclick="filterWorks('research')" data-filter="research" class="filter-btn liquid-glass px-4 py-2 rounded-full text-xs font-medium text-ink-primary hover:bg-white/40 cursor-pointer" data-i18n="cat_research">
-                    Riset & Tulisan
+                <button onclick="filterWorks('roblox')" data-filter="roblox" class="filter-btn liquid-glass px-4 py-2 rounded-full text-xs font-medium text-ink-primary hover:bg-white/40 cursor-pointer">
+                    Roblox & Komunitas
+                </button>
+                <button onclick="filterWorks('research')" data-filter="research" class="filter-btn liquid-glass px-4 py-2 rounded-full text-xs font-medium text-ink-primary hover:bg-white/40 cursor-pointer">
+                    Riset & Publikasi
                 </button>
             </div>
 
@@ -459,13 +514,19 @@
             <!-- Section Header with Print Button -->
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 no-print">
                 <div>
-                    <span class="text-xs font-semibold uppercase tracking-wider text-ink-muted block mb-1" data-i18n="cv_eyebrow">Dokumen Profesional</span>
-                    <h2 class="text-2xl sm:text-3xl font-bold text-ink-primary tracking-tight" data-i18n="cv_title">Curriculum Vitae (CV)</h2>
+                    <span class="text-xs font-semibold uppercase tracking-wider text-ink-muted block mb-1">Dokumen Profesional</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-ink-primary tracking-tight">Curriculum Vitae (CV)</h2>
                 </div>
-                <button onclick="printCV()" class="btn-solid-ink px-5 py-2.5 rounded-2xl text-xs sm:text-sm font-semibold inline-flex items-center gap-2 self-start sm:self-auto cursor-pointer">
-                    <i data-lucide="file-down" class="w-4 h-4"></i>
-                    <span data-i18n="cv_print_btn">Cetak / Simpan CV (PDF)</span>
-                </button>
+                <div class="flex flex-wrap items-center gap-2.5">
+                    <button onclick="copyText('Muhammad Ibnu Sabil, S.Mat — Jakarta Timur (31 Mei 2003) | Kumparan: kumparan.com/muhammad-ibnu-sabil | Studio: IniInu / Renjana Studio / Kiyubi Studio', 'Info Kontak & Profil')" class="px-4 py-2.5 rounded-2xl glass-badge hover:bg-white/45 text-xs sm:text-sm font-medium text-ink-primary inline-flex items-center gap-2 cursor-pointer transition-colors">
+                        <i data-lucide="copy" class="w-4 h-4"></i>
+                        <span>Salin Email / Info Kontak</span>
+                    </button>
+                    <button onclick="printCV()" class="btn-solid-ink px-5 py-2.5 rounded-2xl text-xs sm:text-sm font-semibold inline-flex items-center gap-2 cursor-pointer">
+                        <i data-lucide="file-down" class="w-4 h-4"></i>
+                        <span>Cetak / Simpan CV (PDF)</span>
+                    </button>
+                </div>
             </div>
 
             <!-- Formal Structured Glass CV Sheet -->
@@ -477,170 +538,174 @@
                         <h3 class="text-2xl sm:text-3xl font-bold text-ink-primary tracking-tight">
                             Muhammad Ibnu Sabil, S.Mat
                         </h3>
-                        <p class="text-sm sm:text-base font-medium text-ink-secondary" data-i18n="cv_headline">
-                            Fresh Graduate S-1 Matematika (2026) • Digital Creator & AI-Assisted Developer
+                        <p class="text-sm sm:text-base font-medium text-ink-secondary">
+                            Lulusan S-1 Matematika (2026) • Kreator Digital & Pengembang Sistem Virtual
+                        </p>
+                        <p class="text-xs text-ink-muted cv-print-muted">
+                            Tempat, Tanggal Lahir: Jakarta Timur, 31 Mei 2003
                         </p>
                     </div>
                     <div class="text-xs sm:text-sm text-ink-secondary cv-print-muted space-y-1 md:text-right">
-                        <div>Jakarta Timur, DKI Jakarta, Indonesia</div>
+                        <div>Domisili: <span class="font-medium text-ink-primary">Jakarta Timur, DKI Jakarta</span></div>
                         <div>Kumparan: <span class="font-medium text-ink-primary">kumparan.com/muhammad-ibnu-sabil</span></div>
-                        <div>Roblox / Studio: <span class="font-medium text-ink-primary">IniInu • Renjana Studio • Kiyubi Studio</span></div>
+                        <div>Studio / Portofolio: <span class="font-medium text-ink-primary">IniInu • Renjana Studio • Kiyubi Studio</span></div>
                     </div>
                 </div>
 
                 <!-- CV Section 1: Ringkasan Profesional -->
                 <div class="space-y-2.5">
-                    <h4 class="text-xs font-bold uppercase tracking-widest text-ink-muted cv-print-muted" data-i18n="cv_sec_summary">
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-ink-muted cv-print-muted">
                         Ringkasan Profesional
                     </h4>
-                    <p class="text-sm text-ink-primary leading-relaxed" data-i18n="cv_summary_body">
-                        Lulusan Sarjana Matematika (2026) dari Universitas Islam As-Syafi'iyah dengan kekuatan pada analisis statistik kuantitatif (uji non-parametrik, pengolahan data survei) serta pengembangan perangkat lunak, sistem game Roblox, dan pipeline multimedia berbasis AI-assisted engineering. Terbiasa membangun solusi digital dari nol hingga siap pakai secara mandiri maupun kolaboratif dalam komunitas.
+                    <p class="text-sm text-ink-primary leading-relaxed">
+                        Sarjana Matematika lulusan Universitas Islam As-Syafi'iyah (2026) dengan latar belakang kuat dalam analisis statistik kuantitatif (uji non-parametrik Kruskal-Wallis & Mann-Whitney U) serta kemampuan praktis membangun aplikasi desktop, utilitas otomatisasi, sistem game Roblox, dan pipeline video terprogram melalui pendekatan <em>AI-assisted engineering</em>. Terbiasa mengelola komunitas digital berskala aktif maupun mengeksekusi proyek teknis dari tahap perancangan hingga rilis.
                     </p>
                 </div>
 
-                <!-- CV Section 2: Pendidikan (Kronologis Lengkap) -->
+                <!-- CV Section 2: Riwayat Pendidikan (Kronologis Lengkap + Detail Skripsi) -->
                 <div class="space-y-4">
-                    <h4 class="text-xs font-bold uppercase tracking-widest text-ink-muted cv-print-muted" data-i18n="cv_sec_edu">
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-ink-muted cv-print-muted">
                         Riwayat Pendidikan
                     </h4>
                     <div class="space-y-4">
-                        <!-- S-1 Matematika -->
+                        <!-- S-1 Matematika UIA -->
                         <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
-                            <div>
+                            <div class="space-y-1">
                                 <div class="font-bold text-sm sm:text-base text-ink-primary">Universitas Islam As-Syafi'iyah</div>
-                                <div class="text-xs sm:text-sm font-medium text-ink-secondary" data-i18n="cv_edu_uia_deg">
-                                    S-1 Matematika, Fakultas Sains dan Teknologi
+                                <div class="text-xs sm:text-sm font-medium text-ink-secondary">
+                                    S-1 Matematika, Fakultas Sains dan Teknologi (Dekan FST: Ir. Dudung Hermawan, M.T)
                                 </div>
-                                <p class="text-xs sm:text-sm text-ink-secondary cv-print-muted mt-1" data-i18n="cv_edu_uia_thesis">
-                                    Judul Skripsi: <em>"Analisis Partisipasi Interaksi Sosial pada Komunitas Virtual Roblox (Pulau Indo) Menggunakan Uji Kruskal-Wallis"</em> (61 responden).
+                                <p class="text-xs sm:text-sm text-ink-secondary cv-print-muted">
+                                    <strong>Skripsi:</strong> <em>"Analisis Partisipasi Interaksi Sosial pada Komunitas Virtual Roblox (Pulau Indo) Menggunakan Uji Kruskal-Wallis"</em> (61 responden).
+                                </p>
+                                <p class="text-xs text-ink-muted cv-print-muted">
+                                    Dosen Pembimbing: Drs. Ali Ilham Sofiyat, M.Pd & Marhadi, S.Si, MBA • Dosen Penguji: Andri Saputra, S.Si, M.Mat, CRGP & Lisana Sumarah Pratignyo.
                                 </p>
                             </div>
                             <span class="text-xs font-semibold text-ink-muted cv-print-muted shrink-0">2022 – 2026</span>
                         </div>
 
                         <!-- SMK Nusantara -->
-                        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 pt-2 border-t border-ink-divider">
+                        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 pt-2.5 border-t border-ink-divider">
                             <div>
                                 <div class="font-bold text-sm text-ink-primary">SMK Nusantara</div>
-                                <div class="text-xs text-ink-secondary cv-print-muted" data-i18n="cv_edu_smk">Pendidikan Menengah Kejuruan</div>
+                                <div class="text-xs text-ink-secondary cv-print-muted">Pendidikan Menengah Kejuruan</div>
                             </div>
                             <span class="text-xs font-semibold text-ink-muted cv-print-muted shrink-0">2019 – 2022</span>
                         </div>
 
                         <!-- SMP Negeri 262 -->
-                        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 pt-2 border-t border-ink-divider">
+                        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 pt-2.5 border-t border-ink-divider">
                             <div>
-                                <div class="font-bold text-sm text-ink-primary">SMP Negeri 262</div>
-                                <div class="text-xs text-ink-secondary cv-print-muted" data-i18n="cv_edu_smp">Pendidikan Menengah Pertama</div>
+                                <div class="font-bold text-sm text-ink-primary">SMPN 262</div>
+                                <div class="text-xs text-ink-secondary cv-print-muted">Pendidikan Menengah Pertama</div>
                             </div>
                             <span class="text-xs font-semibold text-ink-muted cv-print-muted shrink-0">2016 – 2019</span>
                         </div>
 
                         <!-- SD Negeri 06 Jatinegara -->
-                        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 pt-2 border-t border-ink-divider">
+                        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 pt-2.5 border-t border-ink-divider">
                             <div>
                                 <div class="font-bold text-sm text-ink-primary">SD Negeri 06 Jatinegara</div>
-                                <div class="text-xs text-ink-secondary cv-print-muted" data-i18n="cv_edu_sd">Pendidikan Dasar</div>
+                                <div class="text-xs text-ink-secondary cv-print-muted">Pendidikan Dasar</div>
                             </div>
                             <span class="text-xs font-semibold text-ink-muted cv-print-muted shrink-0">2010 – 2016</span>
                         </div>
                     </div>
                 </div>
 
-                <!-- CV Section 3: Pengalaman Proyek & Kreasi Mandiri -->
+                <!-- CV Section 3: Pengalaman Proyek & Kepemimpinan Komunitas -->
                 <div class="space-y-4">
-                    <h4 class="text-xs font-bold uppercase tracking-widest text-ink-muted cv-print-muted" data-i18n="cv_sec_exp">
-                        Pengalaman Proyek & Kreasi Mandiri (2025 – 2026)
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-ink-muted cv-print-muted">
+                        Pengalaman Proyek & Kepemimpinan Komunitas (2025 – 2026)
                     </h4>
                     <div class="space-y-4">
                         <!-- Role 1 -->
                         <div>
                             <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
-                                <div class="font-bold text-sm sm:text-base text-ink-primary" data-i18n="cv_exp1_title">
+                                <div class="font-bold text-sm sm:text-base text-ink-primary">
                                     Pengembang Sistem & Map Roblox (Renjana Studio / Kiyubi Studio / IniInu)
                                 </div>
                                 <span class="text-xs font-semibold text-ink-muted cv-print-muted shrink-0">2025 – 2026</span>
                             </div>
                             <ul class="list-disc list-inside text-xs sm:text-sm text-ink-secondary cv-print-muted mt-1.5 space-y-1">
-                                <li data-i18n="cv_exp1_b1">Merancang lingkungan sosial interaktif (Pulau Indo, Delulu, Angkringan Party 18+, ENGENE) beserta tata cahaya panggung, audio tersinkronisasi, dan sistem catalog try-on.</li>
-                                <li data-i18n="cv_exp1_b2">Membangun integrasi webhook donasi Saweria & SociaBuzz via Google Apps Script serta trigger gift TikTok Live ke leaderboard Roblox real-time.</li>
-                                <li data-i18n="cv_exp1_b3">Mengoordinasikan penyelenggaraan acara komunitas virtual Grand Opening Delulu (16 Agu 2026) dan ENGENE (7 Nov 2026).</li>
+                                <li>Merancang dan mengembangkan map komunitas virtual (Pulau Indo, Delulu, Angkringan Party 18+, ENGENE) lengkap dengan sistem try-on catalog shop, pencahayaan panggung, dan interaksi sosial pemain.</li>
+                                <li>Memimpin koordinasi acara virtual komunitas berskala besar: Grand Opening Delulu (16 Agustus 2026) dan Opening ENGENE (7 November 2026).</li>
+                                <li>Membangun integrasi live streaming dengan webhook donasi Saweria & SociaBuzz (Google Apps Script) serta cloud bridge 9:16 untuk TikTok Live di perangkat Samsung Galaxy A14 5G.</li>
                             </ul>
                         </div>
 
                         <!-- Role 2 -->
                         <div class="pt-3 border-t border-ink-divider">
                             <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
-                                <div class="font-bold text-sm sm:text-base text-ink-primary" data-i18n="cv_exp2_title">
+                                <div class="font-bold text-sm sm:text-base text-ink-primary">
                                     Pembangun Utilitas Desktop & Pipeline Video Otomatis
                                 </div>
                                 <span class="text-xs font-semibold text-ink-muted cv-print-muted shrink-0">2025 – 2026</span>
                             </div>
                             <ul class="list-disc list-inside text-xs sm:text-sm text-ink-secondary cv-print-muted mt-1.5 space-y-1">
-                                <li data-i18n="cv_exp2_b1">Mengembangkan AutoClipperinu.exe untuk pemotongan video otomatis dan sinkronisasi subtitle di Windows, dikemas dengan Inno Setup.</li>
-                                <li data-i18n="cv_exp2_b2">Membangun pipeline rendering tipografi kinetik dan animasi 2D/3D lokal berbasis Remotion, React, Three.js, Express, dan FFmpeg.</li>
-                                <li data-i18n="cv_exp2_b3">Membuat utilitas Python HTTP bridge (Inu Export Selection .rbxm) serta plugin Open Cloud DataStore untuk Roblox Studio.</li>
+                                <li>Merilis aplikasi desktop Windows <code>AutoClipperinu.exe</code> (publisher: IniInu) untuk pemotongan video otomatis dan sinkronisasi subtitle, dikemas dengan Inno Setup.</li>
+                                <li>Membangun <code>remotion_studio</code> berbasis React, Three.js (<code>@remotion/three</code>), Express, dan FFmpeg 8.1.2 untuk rendering animasi tipografi kinetik 2D/3D secara terprogram.</li>
+                                <li>Mengembangkan utilitas Python HTTP bridge (Inu Export Selection <code>.rbxm</code>), Luau Obfuscator, serta plugin Roblox Studio untuk migrasi/restore JSON DataStore via Open Cloud API.</li>
                             </ul>
                         </div>
 
                         <!-- Role 3 -->
                         <div class="pt-3 border-t border-ink-divider">
                             <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
-                                <div class="font-bold text-sm sm:text-base text-ink-primary" data-i18n="cv_exp3_title">
-                                    Penulis Konten Digital & Peneliti Komunitas Virtual
+                                <div class="font-bold text-sm sm:text-base text-ink-primary">
+                                    Peneliti Kuantitatif & Kontributor Artikel Digital
                                 </div>
                                 <span class="text-xs font-semibold text-ink-muted cv-print-muted shrink-0">2026</span>
                             </div>
                             <ul class="list-disc list-inside text-xs sm:text-sm text-ink-secondary cv-print-muted mt-1.5 space-y-1">
-                                <li data-i18n="cv_exp3_b1">Menerbitkan artikel profil di Kumparan.com berjudul "Mengenal Lebih Dekat Muhammad Ibnu Sabil: Kreator Digital dan Pengembang Game" (September 2026).</li>
-                                <li data-i18n="cv_exp3_b2">Menyusun naskah publikasi jurnal ilmiah berdasarkan riset kuantitatif interaksi sosial pada komunitas virtual Roblox.</li>
+                                <li>Melakukan analisis kuantitatif non-parametrik (Kruskal-Wallis & post-hoc Mann-Whitney U dengan koreksi Bonferroni) terhadap 61 anggota komunitas Pulau Indo dan menyusunnya menjadi manuskrip jurnal ilmiah.</li>
+                                <li>Memublikasikan artikel profil di Kumparan.com berjudul <em>"Mengenal Lebih Dekat Muhammad Ibnu Sabil: Kreator Digital dan Pengembang Game"</em> (September 2026).</li>
                             </ul>
                         </div>
                     </div>
                 </div>
 
-                <!-- CV Section 4: Kompetensi & Keahlian -->
+                <!-- CV Section 4: Kompetensi & Pendekatan Kerja -->
                 <div class="space-y-4">
-                    <h4 class="text-xs font-bold uppercase tracking-widest text-ink-muted cv-print-muted" data-i18n="cv_sec_skills">
-                        Kompetensi & Keahlian
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-ink-muted cv-print-muted">
+                        Kompetensi & Pendekatan Kerja
                     </h4>
                     <div class="grid md:grid-cols-3 gap-4">
                         <!-- Group 1 -->
                         <div class="liquid-glass-subtle rounded-2xl p-4 space-y-2">
-                            <div class="text-xs font-bold text-ink-primary" data-i18n="cv_sk1_title">Analisis Data & Matematika</div>
+                            <div class="text-xs font-bold text-ink-primary">Analisis Kuantitatif Non-Parametrik</div>
                             <div class="flex flex-wrap gap-1.5">
-                                <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Statistik Non-Parametrik</span>
+                                <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Statistika Non-Parametrik</span>
                                 <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Uji Kruskal-Wallis</span>
                                 <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Mann-Whitney U</span>
                                 <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Koreksi Bonferroni</span>
-                                <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Analisis Kuantitatif</span>
-                                <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Google Sheets & Apps Script</span>
+                                <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Pengolahan Data Survei</span>
                             </div>
                         </div>
 
                         <!-- Group 2 -->
                         <div class="liquid-glass-subtle rounded-2xl p-4 space-y-2">
-                            <div class="text-xs font-bold text-ink-primary" data-i18n="cv_sk2_title">Pengembangan & AI-Assisted Engineering</div>
+                            <div class="text-xs font-bold text-ink-primary">Pengembangan Software Berbantuan AI</div>
                             <div class="flex flex-wrap gap-1.5">
                                 <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Prompt Engineering</span>
+                                <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Luau (Roblox)</span>
                                 <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Python</span>
-                                <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Lua / Luau (Roblox)</span>
                                 <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">JavaScript / TypeScript</span>
                                 <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">React & Remotion</span>
-                                <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Three.js & FFmpeg</span>
-                                <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Inno Setup (.exe)</span>
+                                <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Google Apps Script</span>
+                                <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">FFmpeg & Inno Setup</span>
                             </div>
                         </div>
 
                         <!-- Group 3 -->
                         <div class="liquid-glass-subtle rounded-2xl p-4 space-y-2">
-                            <div class="text-xs font-bold text-ink-primary" data-i18n="cv_sk3_title">Soft Skills & Operasional</div>
+                            <div class="text-xs font-bold text-ink-primary">Manajemen Komunitas & Operasional</div>
                             <div class="flex flex-wrap gap-1.5">
-                                <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Pemecahan Masalah Analitis</span>
                                 <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Manajemen Komunitas Virtual</span>
                                 <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Koordinasi Event Online</span>
-                                <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Kerja Tim</span>
-                                <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Adaptabilitas Teknologi Cepat</span>
+                                <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Operasional Live Streaming</span>
+                                <span class="cv-print-tag px-2.5 py-1 rounded-lg glass-badge text-xs">Pemecahan Masalah Analitis</span>
                             </div>
                         </div>
                     </div>
@@ -652,8 +717,8 @@
         <!-- 5. RISET & PUBLIKASI HIGHLIGHT -->
         <section id="riset" class="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
             <div class="mb-8">
-                <span class="text-xs font-semibold uppercase tracking-wider text-ink-muted block mb-1" data-i18n="res_eyebrow">Karya Tulis & Ilmiah</span>
-                <h2 class="text-2xl sm:text-3xl font-bold text-ink-primary tracking-tight" data-i18n="res_title">Riset & Publikasi</h2>
+                <span class="text-xs font-semibold uppercase tracking-wider text-ink-muted block mb-1">Karya Tulis & Ilmiah</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-ink-primary tracking-tight">Riset & Publikasi</h2>
             </div>
 
             <div class="grid md:grid-cols-2 gap-6">
@@ -667,8 +732,8 @@
                         <h3 class="text-lg sm:text-xl font-bold text-ink-primary leading-snug">
                             Analisis Partisipasi Interaksi Sosial pada Komunitas Virtual Roblox (Pulau Indo) Menggunakan Uji Kruskal-Wallis
                         </h3>
-                        <p class="text-xs sm:text-sm text-ink-secondary leading-relaxed" data-i18n="res_thesis_desc">
-                            Penelitian kuantitatif terhadap 61 responden aktif komunitas Pulau Indo untuk menguji signifikansi perbedaan tingkat partisipasi interaksi sosial menggunakan uji non-parametrik Kruskal-Wallis serta uji lanjut Mann-Whitney U dengan koreksi Bonferroni. Saat ini dalam proses penyusunan naskah publikasi jurnal ilmiah.
+                        <p class="text-xs sm:text-sm text-ink-secondary leading-relaxed">
+                            Penelitian kuantitatif terhadap 61 anggota aktif komunitas Pulau Indo untuk menguji signifikansi perbedaan tingkat partisipasi interaksi sosial menggunakan uji non-parametrik Kruskal-Wallis serta uji lanjut Mann-Whitney U dengan koreksi Bonferroni. Saat ini dalam tahap penyusunan manuskrip jurnal ilmiah.
                         </p>
                     </div>
                     <div class="pt-3 border-t border-ink-divider flex flex-wrap gap-2">
@@ -688,14 +753,14 @@
                         <h3 class="text-lg sm:text-xl font-bold text-ink-primary leading-snug">
                             "Mengenal Lebih Dekat Muhammad Ibnu Sabil: Kreator Digital dan Pengembang Game"
                         </h3>
-                        <p class="text-xs sm:text-sm text-ink-secondary leading-relaxed" data-i18n="res_kumparan_desc">
-                            Artikel profil yang diterbitkan di Kumparan.com pada September 2026, mengulas perjalanan kreatif dalam menggabungkan latar belakang studi Matematika dengan pengembangan dunia virtual Roblox serta alat bantu digital kreatif.
+                        <p class="text-xs sm:text-sm text-ink-secondary leading-relaxed">
+                            Artikel profil yang terbit di Kumparan.com pada September 2026, mengulas perjalanan kreatif dalam menggabungkan latar belakang studi Matematika dengan pengembangan dunia virtual Roblox serta alat bantu digital kreatif.
                         </p>
                     </div>
                     <div class="pt-3 border-t border-ink-divider flex items-center justify-between">
-                        <span class="text-xs font-medium text-ink-muted">Penulis / Profil: MuhammadIbnuSabil</span>
-                        <a href="https://kumparan.com" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-ink-primary inline-flex items-center gap-1 hover:underline">
-                            <span>Kumparan.com</span>
+                        <span class="text-xs font-medium text-ink-muted">kumparan.com/muhammad-ibnu-sabil</span>
+                        <a href="https://kumparan.com/muhammad-ibnu-sabil" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-ink-primary inline-flex items-center gap-1 hover:underline">
+                            <span>Buka Profil</span>
                             <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
                         </a>
                     </div>
@@ -704,16 +769,16 @@
         </section>
 
         <!-- 6. KONTAK & KOLABORASI -->
-        <section id="kontak" class="py-12 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <section id="kontak" class="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
             <div class="liquid-glass-elevated rounded-[2rem] p-6 sm:p-10">
                 <div class="grid lg:grid-cols-12 gap-8 items-start">
 
                     <!-- Left Contact Details & Quick Copy -->
                     <div class="lg:col-span-5 space-y-6">
                         <div class="space-y-2">
-                            <span class="text-xs font-semibold uppercase tracking-wider text-ink-muted block" data-i18n="cnt_eyebrow">Kontak & Peluang</span>
-                            <h2 class="text-2xl sm:text-3xl font-bold text-ink-primary tracking-tight" data-i18n="cnt_title">Terbuka untuk Diskusi & Peluang Kerja</h2>
-                            <p class="text-xs sm:text-sm text-ink-secondary leading-relaxed pt-1" data-i18n="cnt_desc">
+                            <span class="text-xs font-semibold uppercase tracking-wider text-ink-muted block">Kontak & Peluang</span>
+                            <h2 class="text-2xl sm:text-3xl font-bold text-ink-primary tracking-tight">Terbuka untuk Diskusi & Peluang Kerja</h2>
+                            <p class="text-xs sm:text-sm text-ink-secondary leading-relaxed pt-1">
                                 Terbuka untuk peluang kerja <em>entry-level</em> di bidang <strong>Data Analysis</strong>, <strong>IT / Software Support</strong>, <strong>Game / Community Operations</strong>, maupun kolaborasi pengembangan proyek digital.
                             </p>
                         </div>
@@ -726,23 +791,23 @@
                             </div>
                             <div class="flex items-center gap-2.5 text-ink-primary">
                                 <i data-lucide="briefcase" class="w-4 h-4 text-ink-secondary shrink-0"></i>
-                                <span data-i18n="cnt_avail">Fresh Graduate S-1 Matematika (2026) — Siap Bekerja</span>
+                                <span>Lulusan S-1 Matematika (2026) — Siap Bekerja</span>
                             </div>
                         </div>
 
                         <!-- Quick Copy Identity Buttons -->
                         <div class="space-y-2">
-                            <span class="text-xs font-medium text-ink-muted block" data-i18n="cnt_copy_lbl">Salin cepat informasi kontak / profil:</span>
+                            <span class="text-xs font-medium text-ink-muted block">Salin cepat informasi profil:</span>
                             <div class="flex flex-wrap gap-2">
                                 <button onclick="copyText('Muhammad Ibnu Sabil, S.Mat', 'Nama Lengkap')" class="px-3 py-2 rounded-xl glass-badge hover:bg-white/45 text-xs font-medium flex items-center gap-1.5 cursor-pointer transition-colors">
                                     <i data-lucide="copy" class="w-3.5 h-3.5"></i>
-                                    <span>Muhammad Ibnu Sabil</span>
+                                    <span>Muhammad Ibnu Sabil, S.Mat</span>
                                 </button>
-                                <button onclick="copyText('Kumparan: MuhammadIbnuSabil', 'Profil Kumparan')" class="px-3 py-2 rounded-xl glass-badge hover:bg-white/45 text-xs font-medium flex items-center gap-1.5 cursor-pointer transition-colors">
+                                <button onclick="copyText('https://kumparan.com/muhammad-ibnu-sabil', 'Tautan Kumparan')" class="px-3 py-2 rounded-xl glass-badge hover:bg-white/45 text-xs font-medium flex items-center gap-1.5 cursor-pointer transition-colors">
                                     <i data-lucide="copy" class="w-3.5 h-3.5"></i>
-                                    <span>Kumparan: MuhammadIbnuSabil</span>
+                                    <span>Profil Kumparan</span>
                                 </button>
-                                <button onclick="copyText('Studio: IniInu / Renjana Studio / Kiyubi Studio', 'Nama Studio')" class="px-3 py-2 rounded-xl glass-badge hover:bg-white/45 text-xs font-medium flex items-center gap-1.5 cursor-pointer transition-colors">
+                                <button onclick="copyText('IniInu / Renjana Studio / Kiyubi Studio', 'Nama Studio')" class="px-3 py-2 rounded-xl glass-badge hover:bg-white/45 text-xs font-medium flex items-center gap-1.5 cursor-pointer transition-colors">
                                     <i data-lucide="copy" class="w-3.5 h-3.5"></i>
                                     <span>IniInu / Renjana Studio</span>
                                 </button>
@@ -753,21 +818,21 @@
                     <!-- Right Direct Message Form -->
                     <div class="lg:col-span-7">
                         <div class="liquid-glass rounded-3xl p-6 sm:p-7">
-                            <h3 class="text-base sm:text-lg font-bold text-ink-primary mb-4" data-i18n="form_title">Kirim Pesan Langsung</h3>
+                            <h3 class="text-base sm:text-lg font-bold text-ink-primary mb-4">Kirim Pesan Langsung</h3>
                             <form onsubmit="handleContactSubmit(event)" class="space-y-4">
                                 <div class="grid sm:grid-cols-2 gap-4">
                                     <div>
-                                        <label for="senderName" class="block text-xs font-medium text-ink-secondary mb-1.5" data-i18n="form_name">Nama / Instansi</label>
+                                        <label for="senderName" class="block text-xs font-medium text-ink-secondary mb-1.5">Nama / Instansi</label>
                                         <input type="text" id="senderName" required placeholder="Nama Anda atau Perusahaan" class="w-full px-3.5 py-2.5 rounded-xl bg-white/35 border border-white/50 text-sm text-ink-primary placeholder-slate-500 focus:outline-none focus:bg-white/50">
                                     </div>
                                     <div>
-                                        <label for="senderContact" class="block text-xs font-medium text-ink-secondary mb-1.5" data-i18n="form_contact">Email / WhatsApp / LinkedIn</label>
+                                        <label for="senderContact" class="block text-xs font-medium text-ink-secondary mb-1.5">Email / WhatsApp / LinkedIn</label>
                                         <input type="text" id="senderContact" required placeholder="email@domain.com / 08xx" class="w-full px-3.5 py-2.5 rounded-xl bg-white/35 border border-white/50 text-sm text-ink-primary placeholder-slate-500 focus:outline-none focus:bg-white/50">
                                     </div>
                                 </div>
                                 <div>
-                                    <label for="senderTopic" class="block text-xs font-medium text-ink-secondary mb-1.5" data-i18n="form_topic">Topik</label>
-                                    <select id="senderTopic" class="w-full px-3.5 py-2.5 rounded-xl bg-white/40 border border-white/50 text-sm text-slate-900 focus:outline-none">
+                                    <label for="senderTopic" class="block text-xs font-medium text-ink-secondary mb-1.5">Topik</label>
+                                    <select id="senderTopic" class="w-full px-3.5 py-2.5 rounded-xl bg-white/45 border border-white/50 text-sm text-slate-900 focus:outline-none">
                                         <option value="job">Peluang Kerja (Data Analysis / IT Support / Operations)</option>
                                         <option value="roblox">Pengembangan Sistem & Map Roblox</option>
                                         <option value="software">Pembuatan Utilitas Otomasi / Video Pipeline</option>
@@ -775,13 +840,13 @@
                                     </select>
                                 </div>
                                 <div>
-                                    <label for="senderMessage" class="block text-xs font-medium text-ink-secondary mb-1.5" data-i18n="form_msg">Pesan</label>
+                                    <label for="senderMessage" class="block text-xs font-medium text-ink-secondary mb-1.5">Pesan</label>
                                     <textarea id="senderMessage" rows="3" required placeholder="Tuliskan pesan, tawaran kerja, atau detail kolaborasi Anda..." class="w-full px-3.5 py-2.5 rounded-xl bg-white/35 border border-white/50 text-sm text-ink-primary placeholder-slate-500 focus:outline-none focus:bg-white/50 resize-none"></textarea>
                                 </div>
                                 <div class="flex items-center justify-end pt-1">
                                     <button type="submit" class="btn-solid-ink px-6 py-2.5 rounded-xl text-xs sm:text-sm font-semibold inline-flex items-center gap-2 cursor-pointer">
                                         <i data-lucide="send" class="w-3.5 h-3.5"></i>
-                                        <span data-i18n="form_submit">Kirim Pesan</span>
+                                        <span>Kirim Pesan</span>
                                     </button>
                                 </div>
                             </form>
@@ -801,6 +866,61 @@
             <div>Portofolio & Curriculum Vitae • 2026</div>
         </div>
     </footer>
+
+    <!-- =========================================================
+         iOS 26 FLOATING LIQUID GLASS MUSIC PILL (CONTROL CENTER STYLE)
+         ========================================================= -->
+    <aside id="floatingMusicPill" aria-label="Pemutar Musik Latar" class="fixed bottom-4 right-4 z-40 no-print max-w-[calc(100vw-2rem)]">
+        <div id="musicPillContainer" class="liquid-glass-elevated rounded-full sm:rounded-[1.6rem] px-3 py-2.5 sm:px-4 sm:py-3 flex items-center gap-3 transition-all duration-300">
+            
+            <!-- Mini Glass Album Cover + Equalizer -->
+            <div id="musicVisualizerBox" class="relative w-10 h-10 rounded-2xl glass-badge flex items-center justify-center shrink-0 overflow-hidden">
+                <div class="flex items-end gap-[2.5px] h-4" aria-hidden="true">
+                    <span class="eq-bar"></span>
+                    <span class="eq-bar"></span>
+                    <span class="eq-bar"></span>
+                    <span class="eq-bar"></span>
+                </div>
+            </div>
+
+            <!-- Song Metadata + Interactive Progress Bar (Collapsible on Mobile) -->
+            <div id="musicDetailsPanel" class="flex flex-col min-w-[138px] sm:min-w-[175px] max-w-[190px] sm:max-w-[220px] transition-all duration-200">
+                <div class="flex items-baseline justify-between gap-2">
+                    <div class="truncate">
+                        <span class="text-xs font-bold tracking-tight text-ink-primary block truncate leading-tight">APOCALYPSE</span>
+                        <span id="musicArtistSubtitle" class="text-[11px] font-medium text-ink-secondary block truncate leading-tight">CAS</span>
+                    </div>
+                    <span id="musicTimeDisplay" class="text-[10px] font-medium tabular-nums text-ink-muted shrink-0">0:00 / 0:00</span>
+                </div>
+
+                <!-- Interactive Seek Bar -->
+                <div id="musicSeekBar" role="slider" aria-label="Posisi Lagu" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0" class="mt-2 w-full h-2.5 flex items-center cursor-pointer group">
+                    <div class="w-full h-1 rounded-full music-progress-track overflow-hidden relative">
+                        <div id="musicProgressFill" class="h-full w-0 rounded-full music-progress-fill transition-[width] duration-150"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Control Buttons (Play/Pause, Mute, Collapse/Expand) -->
+            <div class="flex items-center gap-1.5 shrink-0">
+                <!-- Primary Play / Pause Button -->
+                <button id="musicPlayBtn" onclick="togglePlayMusic()" class="w-9 h-9 rounded-full btn-solid-ink flex items-center justify-center cursor-pointer shrink-0" aria-label="Putar atau Jeda Musik" title="Putar / Jeda (APOCALYPSE — CAS)">
+                    <i data-lucide="play" id="musicPlayIcon" class="w-4 h-4 ml-0.5"></i>
+                </button>
+
+                <!-- Mute / Unmute Button (Hidden when collapsed) -->
+                <button id="musicMuteBtn" onclick="toggleMuteMusic()" class="w-8 h-8 rounded-full glass-badge hover:bg-white/45 flex items-center justify-center text-ink-primary cursor-pointer transition-colors" aria-label="Bisukan atau Suarakan" title="Mute / Unmute">
+                    <i data-lucide="volume-2" id="musicMuteIcon" class="w-3.5 h-3.5"></i>
+                </button>
+
+                <!-- Expand / Collapse Pill Button -->
+                <button id="musicCollapseBtn" onclick="toggleCollapseMusic()" class="w-8 h-8 rounded-full glass-badge hover:bg-white/45 flex items-center justify-center text-ink-secondary cursor-pointer transition-colors" aria-label="Perkecil atau Perluas Pemutar" title="Perkecil / Perluas">
+                    <i data-lucide="chevron-right" id="musicCollapseIcon" class="w-3.5 h-3.5"></i>
+                </button>
+            </div>
+
+        </div>
+    </aside>
 
     <!-- GLASS PROJECT DETAIL MODAL -->
     <div id="projectModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 no-print">
@@ -824,17 +944,17 @@
             <!-- Scrollable Content -->
             <div class="p-6 overflow-y-auto space-y-5 text-sm">
                 <div>
-                    <h4 class="text-xs font-bold uppercase tracking-wider text-ink-muted mb-1.5" id="mLblBg">Latar Belakang Proyek</h4>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-ink-muted mb-1.5">Latar Belakang Proyek</h4>
                     <p id="mBackground" class="text-ink-primary leading-relaxed"></p>
                 </div>
 
                 <div>
-                    <h4 class="text-xs font-bold uppercase tracking-wider text-ink-muted mb-2" id="mLblFeat">Fitur Utama</h4>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-ink-muted mb-2">Fitur Utama</h4>
                     <ul id="mFeatures" class="space-y-1.5 text-ink-secondary"></ul>
                 </div>
 
                 <div>
-                    <h4 class="text-xs font-bold uppercase tracking-wider text-ink-muted mb-2" id="mLblTech">Teknologi & Pendekatan</h4>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-ink-muted mb-2">Teknologi & Pendekatan</h4>
                     <div id="mTech" class="flex flex-wrap gap-1.5"></div>
                 </div>
             </div>
@@ -842,54 +962,39 @@
             <!-- Footer -->
             <div class="px-6 py-4 border-t border-ink-divider flex items-center justify-between">
                 <span class="text-xs text-ink-muted">Muhammad Ibnu Sabil</span>
-                <button onclick="closeModal()" class="btn-solid-ink px-4 py-2 rounded-full text-xs font-semibold cursor-pointer" id="mCloseBtn">Tutup</button>
+                <button onclick="closeModal()" class="btn-solid-ink px-4 py-2 rounded-full text-xs font-semibold cursor-pointer">Tutup</button>
             </div>
         </div>
     </div>
 
     <!-- TOAST NOTIFICATION -->
-    <div id="toastNotification" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-2xl liquid-glass-elevated text-xs font-medium text-ink-primary no-print">
-        <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+    <div id="toastNotification" class="fixed bottom-20 right-4 sm:right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-2xl liquid-glass-elevated text-xs font-medium text-ink-primary no-print max-w-[calc(100vw-2rem)]">
+        <i data-lucide="info" class="w-4 h-4 text-ink-primary shrink-0"></i>
         <span id="toastText">Tersalin ke clipboard.</span>
     </div>
 
     <!-- JAVASCRIPT LOGIC -->
     <script>
-        let lang = 'id';
         let activeFilter = 'all';
         let isDusk = false;
 
-        // 10 Authentic Projects Data
+        // =========================================================
+        // 10 KARYA NYATA MUHAMMAD IBNU SABIL
+        // =========================================================
         const worksData = [
             {
                 id: 1,
                 category: 'desktop',
                 year: '2026',
                 icon: 'scissors',
-                title: {
-                    id: 'AutoClipperinu (AutoClipperinu.exe)',
-                    en: 'AutoClipperinu (AutoClipperinu.exe)'
-                },
-                summary: {
-                    id: 'Aplikasi desktop Windows untuk pemotongan video otomatis dengan editor subtitle tersinkronisasi, dikemas menjadi installer Windows via Inno Setup (Publisher: IniInu).',
-                    en: 'Windows desktop application for automated video clipping with a synchronized subtitle editor, packaged as a Windows installer via Inno Setup (Publisher: IniInu).'
-                },
-                background: {
-                    id: 'Dibangun untuk menyederhanakan alur kerja pemotongan video berdurasi panjang menjadi klip-klip pendek secara lokal di Windows, lengkap dengan pengaturan takarir yang presisi tanpa bergantung pada layanan cloud berbayar.',
-                    en: 'Built to streamline the workflow of slicing long-form videos into short clips locally on Windows, complete with accurate subtitle timing without relying on paid cloud services.'
-                },
-                features: {
-                    id: [
-                        'Pemotongan segmen video otomatis berbasis rentang waktu menggunakan FFmpeg.',
-                        'Editor subtitle tersinkronisasi untuk penyesuaian teks dan waktu tayang klip.',
-                        'Distribusi aplikasi mandiri dalam format installer Windows (.exe) melalui Inno Setup.'
-                    ],
-                    en: [
-                        'Automated time-range video segment clipping powered by FFmpeg.',
-                        'Synchronized subtitle editor for adjusting captions and clip timestamps.',
-                        'Standalone Windows installer (.exe) distribution packaged via Inno Setup.'
-                    ]
-                },
+                title: 'AutoClipperinu.exe',
+                summary: 'Aplikasi desktop Windows untuk pemotongan video otomatis dengan editor subtitle tersinkronisasi, dikemas menjadi installer Windows via Inno Setup (Publisher: IniInu).',
+                background: 'Dibangun untuk menyederhanakan alur kerja pemotongan video berdurasi panjang menjadi klip-klip pendek secara lokal di Windows, lengkap dengan pengaturan takarir yang presisi tanpa bergantung pada layanan cloud berbayar.',
+                features: [
+                    'Pemotongan segmen video otomatis berbasis rentang waktu secara lokal di Windows.',
+                    'Editor subtitle tersinkronisasi untuk penyesuaian teks dan waktu tayang klip.',
+                    'Distribusi aplikasi mandiri dalam format installer Windows (.exe) via Inno Setup (Publisher: IniInu).'
+                ],
                 tech: ['Python', 'FFmpeg', 'Windows Desktop (.exe)', 'Inno Setup', 'AI-Assisted Prototyping']
             },
             {
@@ -897,216 +1002,104 @@
                 category: 'video',
                 year: '2026',
                 icon: 'clapperboard',
-                title: {
-                    id: 'Remotion 2D/3D Kinetic Studio',
-                    en: 'Remotion 2D/3D Kinetic Studio'
-                },
-                summary: {
-                    id: 'Pipeline studio rendering animasi & tipografi kinetik 2D/3D lokal menggunakan Remotion, React, Three.js (@remotion/three), Express, dan FFmpeg di Windows & Termux.',
-                    en: 'Local 2D/3D animation & kinetic typography rendering studio pipeline built with Remotion, React, Three.js (@remotion/three), Express, and FFmpeg on Windows & Termux.'
-                },
-                background: {
-                    id: 'Eksplorasi pembuatan video berbasis kode (programmatic video) yang memadukan komponen React, objek ruang 3D Three.js, serta server lokal Express untuk merender animasi teks dan visual secara otomatis.',
-                    en: 'An exploration into code-driven programmatic video combining React components, Three.js 3D scenes, and a local Express server to automate text and visual animation rendering.'
-                },
-                features: {
-                    id: [
-                        'Komposisi tipografi kinetik 2D dan adegan 3D berbasis React & @remotion/three.',
-                        'Server antrean render lokal menggunakan Express dan FFmpeg.',
-                        'Dapat dijalankan pada lingkungan Windows maupun Termux.'
-                    ],
-                    en: [
-                        '2D kinetic typography and 3D scene compositions built with React & @remotion/three.',
-                        'Local rendering queue server powered by Express and FFmpeg.',
-                        'Compatible across both Windows and Termux environments.'
-                    ]
-                },
-                tech: ['Remotion', 'React', 'Three.js (@remotion/three)', 'Express', 'FFmpeg']
+                title: 'Remotion 2D/3D Kinetic Studio (remotion_studio)',
+                summary: 'Pipeline studio rendering animasi & tipografi kinetik 2D/3D lokal menggunakan Remotion, React, Three.js (@remotion/three), Express, dan FFmpeg 8.1.2.',
+                background: 'Eksplorasi pembuatan video berbasis kode (programmatic video) melalui proyek remotion_studio yang memadukan komponen React, objek ruang 3D Three.js, serta server lokal Express untuk merender animasi teks dan visual secara otomatis.',
+                features: [
+                    'Komposisi tipografi kinetik 2D dan adegan 3D berbasis React & @remotion/three.',
+                    'Server antrean render lokal menggunakan Express dan mesin encoding FFmpeg 8.1.2.',
+                    'Mendukung eksekusi terprogram untuk pembuatan konten motion graphics berulang.'
+                ],
+                tech: ['Remotion', 'React', 'Three.js (@remotion/three)', 'Express', 'FFmpeg 8.1.2']
             },
             {
                 id: 3,
                 category: 'roblox',
                 year: '2026',
                 icon: 'sparkles',
-                title: {
-                    id: 'Roblox Player "Wrapped" (WrappedClient)',
-                    en: 'Roblox Player "Wrapped" (WrappedClient)'
-                },
-                summary: {
-                    id: 'Pengalaman statistik pemain interaktif bergaya Wrapped di dalam Roblox yang memanfaatkan RoProxy untuk mengambil dan memvisualisasikan riwayat aktivitas pemain ke dalam slide UI.',
-                    en: 'Interactive Wrapped-style player statistics experience inside Roblox utilizing RoProxy to fetch and visualize player activity history into UI slides.'
-                },
-                background: {
-                    id: 'Terinspirasi dari format rekap tahunan interaktif, sistem ini menyajikan informasi profil, lencana, dan riwayat aktivitas pemain Roblox langsung di dalam permainan melalui rangkaian slide antarmuka yang halus.',
-                    en: 'Inspired by interactive year-in-review formats, this system presents a Roblox player’s profile data, badges, and activity history directly in-game via smooth UI slides.'
-                },
-                features: {
-                    id: [
-                        'Pengambilan data publik akun Roblox melalui endpoint RoProxy secara aman dari sisi server.',
-                        'Visualisasi data ke dalam beberapa halaman slide UI interaktif dengan transisi halus.',
-                        'Tata letak UI responsif berbasis skala untuk berbagai ukuran layar perangkat.'
-                    ],
-                    en: [
-                        'Fetches public Roblox account metadata via RoProxy endpoints securely from the server.',
-                        'Visualizes metrics across interactive UI slides with smooth transitions.',
-                        'Scale-based responsive UI layout supporting multiple device screen sizes.'
-                    ]
-                },
-                tech: ['Luau', 'Roblox Studio', 'RoProxy API', 'HttpService', 'ScreenGui']
+                title: 'WrappedClient (Roblox Player Stats Wrapped)',
+                summary: 'Pengalaman statistik pemain interaktif bergaya Wrapped di dalam Roblox yang memanfaatkan RoProxy untuk mengambil dan memvisualisasikan riwayat aktivitas pemain ke dalam UI multi-slide.',
+                background: 'Terinspirasi dari format rekap tahunan interaktif, sistem WrappedClient menyajikan informasi profil, lencana, dan riwayat aktivitas pemain Roblox langsung di dalam permainan melalui rangkaian slide antarmuka yang halus.',
+                features: [
+                    'Pengambilan data publik akun Roblox melalui endpoint RoProxy secara aman dari sisi server.',
+                    'Visualisasi data ke dalam UI multi-slide interaktif dengan transisi halus.',
+                    'Tata letak UI responsif berbasis skala untuk berbagai ukuran layar perangkat.'
+                ],
+                tech: ['Luau', 'Roblox Studio', 'RoProxy API', 'HttpService', 'Multi-Slide ScreenGui']
             },
             {
                 id: 4,
                 category: 'roblox',
                 year: '2026',
                 icon: 'map',
-                title: {
-                    id: 'Ekosistem Map & Komunitas Virtual (Pulau Indo, Delulu, Angkringan Party 18+, ENGENE)',
-                    en: 'Virtual Map & Community Ecosystem (Pulau Indo, Delulu, Angkringan Party 18+, ENGENE)'
-                },
-                summary: {
-                    id: 'Pengembangan lingkungan sosial interaktif di Roblox Studio (nightclub, beach club, sky-palace, bertema ENHYPEN) lengkap dengan stage lighting, pemutar audio tersinkronisasi, dan catalog try-on shop.',
-                    en: 'Interactive social environments in Roblox Studio (nightclub, beach club, sky-palace, ENHYPEN-themed) complete with stage lighting, synchronized audio player, and catalog try-on shop.'
-                },
-                background: {
-                    id: 'Membangun dan mengelola ruang interaksi sosial virtual di bawah Renjana Studio dan Kiyubi Studio, termasuk penyelenggaraan acara komunitas seperti Grand Opening Delulu (16 Agu 2026) dan ENGENE (7 Nov 2026).',
-                    en: 'Built and maintained virtual social spaces under Renjana Studio and Kiyubi Studio, including hosting community events such as the Delulu Grand Opening (Aug 16, 2026) and ENGENE (Nov 7, 2026).'
-                },
-                features: {
-                    id: [
-                        'Tata cahaya panggung konser (stage lighting) dinamis dan pemutar audio tersinkronisasi.',
-                        'Fitur Catalog Try-On Shop di dalam map agar pemain dapat mencoba item avatar secara langsung.',
-                        'Penyelenggaraan acara komunitas Grand Opening Delulu (16 Agu 2026) dan ENGENE (7 Nov 2026).'
-                    ],
-                    en: [
-                        'Dynamic concert stage lighting and server-synchronized audio player.',
-                        'In-map Catalog Try-On Shop allowing players to preview avatar accessories live.',
-                        'Coordinated community Grand Opening events for Delulu (Aug 16, 2026) and ENGENE (Nov 7, 2026).'
-                    ]
-                },
-                tech: ['Roblox Studio', 'Luau', 'Stage Lighting', 'Catalog Try-On', 'Community Events']
+                title: 'Ekosistem Komunitas Virtual & Map Roblox',
+                summary: 'Pengembangan lingkungan sosial interaktif (Pulau Indo, Delulu, Angkringan Party 18+, ENGENE) di bawah Renjana Studio & Kiyubi Studio lengkap dengan try-on catalog shop.',
+                background: 'Membangun dan mengelola ruang interaksi sosial virtual di bawah Renjana Studio dan Kiyubi Studio, termasuk memimpin koordinasi acara komunitas Grand Opening Delulu (16 Agustus 2026) dan Opening ENGENE (7 November 2026).',
+                features: [
+                    'Perancangan lingkungan sosial virtual: Pulau Indo, Delulu, Angkringan Party 18+, dan ENGENE.',
+                    'Fitur Try-On Catalog Shop di dalam map agar pemain dapat mencoba item avatar secara langsung.',
+                    'Penyelenggaraan acara komunitas Grand Opening Delulu (16 Agustus 2026) dan Opening ENGENE (7 November 2026).'
+                ],
+                tech: ['Roblox Studio', 'Luau', 'Try-On Catalog Shop', 'Renjana Studio', 'Kiyubi Studio']
             },
             {
                 id: 5,
                 category: 'roblox',
                 year: '2026',
                 icon: 'radio',
-                title: {
-                    id: 'Integrasi Live Donation & TikTok Stream Bridge',
-                    en: 'Live Donation & TikTok Stream Bridge Integration'
-                },
-                summary: {
-                    id: 'Penghubung webhook donasi Saweria & SociaBuzz melalui Google Apps Script serta trigger gift TikTok Live ke dalam gameplay dan leaderboard real-time di Roblox, dilengkapi overlay greenscreen 9:16.',
-                    en: 'Saweria & SociaBuzz donation webhook bridge via Google Apps Script plus TikTok Live gift triggers into real-time Roblox gameplay and leaderboards, complete with a 9:16 greenscreen overlay.'
-                },
-                background: {
-                    id: 'Dirancang untuk menghubungkan interaksi penonton siaran langsung (live stream) secara otomatis ke peristiwa di dalam server Roblox agar kreator dapat berinteraksi langsung dengan pendukungnya.',
-                    en: 'Designed to connect livestream audience interactions automatically to events inside a Roblox server so creators can engage live with their supporters.'
-                },
-                features: {
-                    id: [
-                        'Penerimaan webhook Saweria dan SociaBuzz menggunakan Google Apps Script.',
-                        'Sinkronisasi trigger gift TikTok Live ke event dalam game dan papan peringkat (leaderboard) real-time.',
-                        'Tampilan overlay greenscreen rasio 9:16 untuk kebutuhan siaran vertikal.'
-                    ],
-                    en: [
-                        'Receives Saweria and SociaBuzz webhooks via Google Apps Script.',
-                        'Synchronizes TikTok Live gift triggers to in-game events and real-time leaderboards.',
-                        'Includes a 9:16 greenscreen overlay tailored for vertical streaming.'
-                    ]
-                },
-                tech: ['Google Apps Script', 'Luau', 'Webhooks (Saweria/SociaBuzz)', 'TikTok Live Trigger', '9:16 Overlay']
+                title: 'Integrasi Webhook Donasi & TikTok Live Bridge',
+                summary: 'Penghubung webhook donasi Saweria & SociaBuzz melalui Google Apps Script serta cloud bridge 9:16 untuk TikTok Live di perangkat Samsung Galaxy A14 5G.',
+                background: 'Dirancang untuk menghubungkan interaksi penonton siaran langsung (live stream) secara otomatis ke peristiwa di dalam server Roblox agar kreator dapat berinteraksi langsung dengan pendukungnya melalui perangkat mobile.',
+                features: [
+                    'Penerimaan dan penerusan webhook Saweria dan SociaBuzz menggunakan Google Apps Script.',
+                    'Sinkronisasi trigger gift TikTok Live ke gameplay dan leaderboard real-time Roblox.',
+                    'Konfigurasi cloud bridge rasio vertikal 9:16 yang dioptimalkan untuk Samsung Galaxy A14 5G.'
+                ],
+                tech: ['Google Apps Script', 'Luau', 'Saweria & SociaBuzz Webhook', 'TikTok Live Bridge', '9:16 Cloud Overlay']
             },
             {
                 id: 6,
                 category: 'desktop',
                 year: '2026',
                 icon: 'wrench',
-                title: {
-                    id: 'Inu Export Selection & Luau Obfuscator',
-                    en: 'Inu Export Selection & Luau Obfuscator'
-                },
-                summary: {
-                    id: 'Utilitas desktop berbasis Python dengan local HTTP bridge untuk mengekspor aset .rbxm dari Roblox Studio serta alat proteksi/obfuscation skrip Luau yang dikemas dengan Inno Setup.',
-                    en: 'Python-based desktop utilities featuring a local HTTP bridge to export .rbxm assets from Roblox Studio alongside a Luau script obfuscation tool packaged with Inno Setup.'
-                },
-                background: {
-                    id: 'Mempermudah proses pencadangan aset langsung dari Roblox Studio ke penyimpanan lokal serta memberikan lapisan perlindungan dasar pada distribusi skrip Luau.',
-                    en: 'Simplifies backing up assets directly from Roblox Studio to local storage while providing a basic protection layer for distributed Luau scripts.'
-                },
-                features: {
-                    id: [
-                        'Komunikasi plugin Roblox Studio ke skrip Python lokal melalui HTTP bridge untuk ekspor file .rbxm.',
-                        'Utilitas obfuscation skrip Luau untuk menyamarkan struktur kode sebelum distribusi.',
-                        'Dikemas sebagai installer Windows menggunakan Inno Setup.'
-                    ],
-                    en: [
-                        'Bridges a Roblox Studio plugin to a local Python listener via HTTP for .rbxm asset exports.',
-                        'Luau script obfuscation utility to obscure source structure prior to distribution.',
-                        'Packaged as a Windows installer using Inno Setup.'
-                    ]
-                },
-                tech: ['Python', 'Local HTTP Bridge', 'Roblox Plugin API', 'Luau', 'Inno Setup']
+                title: 'Inu Export Selection & Luau Obfuscator',
+                summary: 'Utilitas desktop berbasis Python dengan local HTTP bridge untuk mengekspor aset .rbxm dari Roblox Studio serta alat obfuscation skrip Luau yang dikemas dengan Inno Setup.',
+                background: 'Mempermudah proses pencadangan aset langsung dari Roblox Studio ke penyimpanan lokal serta memberikan lapisan perlindungan dasar pada distribusi skrip Luau.',
+                features: [
+                    'Komunikasi plugin Roblox Studio ke skrip Python lokal melalui HTTP bridge untuk ekspor file .rbxm.',
+                    'Utilitas desktop Luau Obfuscator untuk menyamarkan struktur skrip sebelum distribusi.',
+                    'Dikemas sebagai installer Windows mandiri menggunakan Inno Setup.'
+                ],
+                tech: ['Python', 'Local HTTP Bridge', 'Roblox Plugin API (.rbxm)', 'Luau Obfuscator', 'Inno Setup']
             },
             {
                 id: 7,
                 category: 'roblox',
                 year: '2026',
                 icon: 'database',
-                title: {
-                    id: 'Open Cloud DataStore & Studio Plugins',
-                    en: 'Open Cloud DataStore & Studio Plugins'
-                },
-                summary: {
-                    id: 'Eksplorasi dan pengembangan plugin Roblox Studio untuk migrasi/restore entri DataStore lintas Universe ID menggunakan Open Cloud API, sistem drone text display, dan polygon-to-part builder.',
-                    en: 'Exploration and development of Roblox Studio plugins for cross-Universe ID DataStore entry migration/restore using Open Cloud API, drone text display systems, and a polygon-to-part builder.'
-                },
-                background: {
-                    id: 'Kumpulan alat bantu teknis di dalam Roblox Studio untuk mengatasi kebutuhan pemeliharaan data antar-experience dan otomatisasi pembentukan geometri serta tampilan teks udara.',
-                    en: 'A collection of technical utilities inside Roblox Studio addressing cross-experience data maintenance and automated geometry/aerial text generation.'
-                },
-                features: {
-                    id: [
-                        'Migrasi dan pemulihan (restore) entri DataStore lintas Universe ID via Roblox Open Cloud API.',
-                        'Sistem tampilan teks formasi drone di lingkungan 3D Roblox.',
-                        'Plugin polygon-to-part builder untuk konversi bentuk poligon menjadi bagian (Part) di Studio.'
-                    ],
-                    en: [
-                        'Migrates and restores DataStore entries across Universe IDs via the Roblox Open Cloud API.',
-                        'Aerial drone formation text display system within Roblox 3D environments.',
-                        'Polygon-to-part builder plugin converting polygon coordinates into Studio Parts.'
-                    ]
-                },
-                tech: ['Roblox Open Cloud API', 'DataStore', 'Roblox Studio Plugins', 'Luau']
+                title: 'Open Cloud DataStore Migration Plugin',
+                summary: 'Plugin Roblox Studio untuk melakukan migrasi dan pemulihan (restore) data JSON DataStore lintas Universe ID menggunakan Roblox Open Cloud API.',
+                background: 'Dibangun untuk mengatasi kebutuhan teknis pemindahan data pemain antar-experience berbeda di Roblox tanpa kehilangan struktur JSON yang sudah tersimpan.',
+                features: [
+                    'Membaca dan menulis ulang entri JSON DataStore lintas Universe ID via Roblox Open Cloud API.',
+                    'Antarmuka plugin langsung di dalam Roblox Studio untuk proses migrasi dan restore terarah.',
+                    'Validasi struktur kunci (key) dan payload JSON sebelum proses penulisan ulang dijalankan.'
+                ],
+                tech: ['Roblox Open Cloud API', 'DataStore JSON', 'Roblox Studio Plugin', 'Luau']
             },
             {
                 id: 8,
                 category: 'research',
                 year: '2026',
                 icon: 'sigma',
-                title: {
-                    id: 'Skripsi Kuantitatif: Analisis Interaksi Sosial Komunitas Virtual',
-                    en: 'Quantitative Thesis: Virtual Community Social Interaction Analysis'
-                },
-                summary: {
-                    id: 'Penelitian S-1 Matematika mengenai partisipasi interaksi sosial pada komunitas Roblox (Pulau Indo) terhadap 61 responden menggunakan uji non-parametrik Kruskal-Wallis dan post-hoc Mann-Whitney U dengan koreksi Bonferroni.',
-                    en: 'B.Sc. Mathematics research on social interaction participation in the Roblox (Pulau Indo) community across 61 respondents using non-parametric Kruskal-Wallis and post-hoc Mann-Whitney U tests with Bonferroni correction.'
-                },
-                background: {
-                    id: 'Tugas akhir S-1 Matematika di Universitas Islam As-Syafi\'iyah (2026) yang mengkaji dinamika partisipasi sosial pengguna di dalam dunia virtual secara kuantitatif. Saat ini naskah sedang disiapkan untuk publikasi jurnal ilmiah.',
-                    en: 'Undergraduate Mathematics thesis at Universitas Islam As-Syafi\'iyah (2026) quantitatively examining user social participation dynamics inside virtual worlds. Currently being prepared for peer-reviewed journal publication.'
-                },
-                features: {
-                    id: [
-                        'Pengumpulan dan pengolahan data survei kuantitatif dari 61 responden komunitas Pulau Indo.',
-                        'Analisis perbandingan antar-kelompok menggunakan uji non-parametrik Kruskal-Wallis.',
-                        'Uji lanjut (post-hoc) Mann-Whitney U dengan penyesuaian tingkat signifikansi koreksi Bonferroni.'
-                    ],
-                    en: [
-                        'Collection and processing of quantitative survey data from 61 Pulau Indo community respondents.',
-                        'Multi-group comparison analysis utilizing the non-parametric Kruskal-Wallis test.',
-                        'Post-hoc pairwise testing via Mann-Whitney U with Bonferroni significance correction.'
-                    ]
-                },
+                title: 'Skripsi S-1 Matematika: Analisis Interaksi Sosial Pulau Indo',
+                summary: 'Penelitian kuantitatif menggunakan uji Kruskal-Wallis dan Mann-Whitney U + koreksi Bonferroni terhadap 61 anggota komunitas virtual Roblox Pulau Indo.',
+                background: 'Tugas akhir S-1 Matematika di Universitas Islam As-Syafi\'iyah (2026) di bawah bimbingan Drs. Ali Ilham Sofiyat, M.Pd & Marhadi, S.Si, MBA. Saat ini naskah sedang disiapkan menjadi manuskrip publikasi jurnal ilmiah.',
+                features: [
+                    'Pengumpulan dan pengolahan data survei kuantitatif dari 61 anggota komunitas virtual Pulau Indo.',
+                    'Pengujian hipotesis perbandingan multi-kelompok menggunakan uji non-parametrik Kruskal-Wallis.',
+                    'Uji lanjut (post-hoc) Mann-Whitney U dengan penyesuaian signifikansi koreksi Bonferroni.'
+                ],
                 tech: ['Statistika Non-Parametrik', 'Uji Kruskal-Wallis', 'Mann-Whitney U', 'Koreksi Bonferroni']
             },
             {
@@ -1114,215 +1107,38 @@
                 category: 'research',
                 year: 'Sep 2026',
                 icon: 'newspaper',
-                title: {
-                    id: 'Profil & Artikel Digital di Kumparan',
-                    en: 'Digital Profile & Feature Article on Kumparan'
-                },
-                summary: {
-                    id: 'Publikasi artikel profil berjudul "Mengenal Lebih Dekat Muhammad Ibnu Sabil: Kreator Digital dan Pengembang Game" di Kumparan.com (September 2026).',
-                    en: 'Published profile article titled "Mengenal Lebih Dekat Muhammad Ibnu Sabil: Kreator Digital dan Pengembang Game" on Kumparan.com (September 2026).'
-                },
-                background: {
-                    id: 'Dokumentasi publik mengenai latar belakang pendidikan Matematika dan perjalanan berkarya di ekosistem game serta pengembangan alat kreatif digital.',
-                    en: 'Public feature documenting an academic background in Mathematics alongside creative work in game ecosystems and digital utility development.'
-                },
-                features: {
-                    id: [
-                        'Terbit di platform media digital Kumparan.com pada September 2026.',
-                        'Mengulas rekam jejak karya sebagai kreator digital dan pengembang pengalaman Roblox.'
-                    ],
-                    en: [
-                        'Published on the Kumparan.com digital media platform in September 2026.',
-                        'Highlights creative milestones as a digital creator and Roblox experience developer.'
-                    ]
-                },
-                tech: ['Kumparan.com', 'Penulisan Profil', 'Komunikasi Digital']
+                title: 'Publikasi Profil Kumparan.com',
+                summary: 'Artikel profil berjudul "Mengenal Lebih Dekat Muhammad Ibnu Sabil: Kreator Digital dan Pengembang Game" yang terbit di Kumparan.com pada September 2026.',
+                background: 'Dokumentasi publik mengenai latar belakang pendidikan S-1 Matematika dan perjalanan berkarya di ekosistem game serta pengembangan alat kreatif digital.',
+                features: [
+                    'Terbit resmi di platform media digital Kumparan.com pada September 2026.',
+                    'Mengulas rekam jejak karya sebagai kreator digital dan pengembang pengalaman virtual Roblox.'
+                ],
+                tech: ['Kumparan.com', 'Penulisan Profil', 'Publikasi Digital']
             },
             {
                 id: 10,
                 category: 'video',
                 year: '2025 – 2026',
                 icon: 'film',
-                title: {
-                    id: 'Eksperimen Konten & Utilitas Tambahan',
-                    en: 'Content Experiments & Auxiliary Utilities'
-                },
-                summary: {
-                    id: 'Pengembangan konsep kanal animasi horor 2D "SeHorror", konfigurasi tabel frekuensi radio UHF 16-channel pada CHIRP CSV, serta berbagai sistem UI responsif skala penuh di Roblox.',
-                    en: 'Development of the "SeHorror" 2D animated horror channel concept, 16-channel UHF radio frequency table configurations in CHIRP CSV, and full-scale responsive UI systems in Roblox.'
-                },
-                background: {
-                    id: 'Rangkaian eksplorasi teknis lintas bidang mulai dari perencanaan produksi konten animasi 2D, pemrograman frekuensi perangkat komunikasi radio UHF, hingga standarisasi antarmuka pengguna responsif.',
-                    en: 'Cross-disciplinary technical explorations spanning 2D animated content planning, UHF radio transceiver frequency programming, and standardized responsive user interfaces.'
-                },
-                features: {
-                    id: [
-                        'Konsep produksi konten dan alur cerita kanal animasi horor 2D "SeHorror".',
-                        'Pemetaan dan konfigurasi tabel frekuensi radio UHF 16-channel menggunakan format CHIRP CSV.',
-                        'Pengembangan komponen UI responsif skala penuh (Scale-based GUI) untuk berbagai resolusi layar.'
-                    ],
-                    en: [
-                        'Content production concept and narrative structure for the "SeHorror" 2D horror animation channel.',
-                        'Mapping and configuration of 16-channel UHF radio frequency tables using CHIRP CSV format.',
-                        'Development of full-scale responsive UI components across varying screen resolutions.'
-                    ]
-                },
-                tech: ['Animasi 2D', 'CHIRP CSV (UHF)', 'Responsive GUI', 'AI-Assisted Workflow']
+                title: 'Eksperimen Kreatif & Utilitas Teknis (SeHorror & CHIRP CSV)',
+                summary: 'Pengembangan konsep kanal animasi horor 2D SeHorror ("Penumpang Terakhir di Halte Jam 01.14") serta konversi tabel frekuensi radio UHF 16 kanal ke format CHIRP CSV.',
+                background: 'Rangkaian eksplorasi lintas bidang yang menggabungkan penceritaan visual horor lokal 2D dan konfigurasi teknis perangkat komunikasi radio frekuensi UHF.',
+                features: [
+                    'Perancangan konsep produksi dan naskah episode kanal animasi horor 2D SeHorror berjudul "Penumpang Terakhir di Halte Jam 01.14".',
+                    'Pemetaan dan konversi tabel frekuensi radio UHF 16 kanal ke dalam format standar CHIRP CSV.',
+                    'Standarisasi alur kerja produksi aset visual dan konfigurasi teknis berbasis skrip.'
+                ],
+                tech: ['Animasi 2D (SeHorror)', 'CHIRP CSV (UHF 16 Kanal)', 'Konfigurasi Frekuensi', 'AI-Assisted Workflow']
             }
         ];
 
-        // Bilingual UI Dictionary
-        const dictionary = {
-            id: {
-                nav_summary: 'Ringkasan',
-                nav_works: 'Karya & Proyek',
-                nav_cv: 'Curriculum Vitae (CV)',
-                nav_research: 'Riset & Publikasi',
-                nav_contact: 'Kontak',
-                nav_print: 'Cetak / PDF CV',
-                hero_pill: 'Lulusan S-1 Matematika (2026) • Terbuka untuk Peluang Kerja & Kolaborasi',
-                hero_subtitle: 'Sarjana Matematika (S.Mat) • Kreator Digital & Pembangun Sistem Virtual',
-                hero_bio: 'Lulusan S-1 Matematika dari Universitas Islam As-Syafi\'iyah (2026) yang memadukan analisis kuantitatif dengan praktik pengembangan perangkat lunak berbasis AI-assisted engineering. Aktif membangun lingkungan sosial interaktif di Roblox, utilitas desktop Windows, pipeline animasi video terprogram, serta riset perilaku komunitas virtual.',
-                btn_view_cv: 'Lihat CV Lengkap',
-                btn_explore_works: 'Eksplor 10 Karya',
-                w1_label: 'Domisili & Status',
-                w1_sub: 'S-1 Matematika • 2026',
-                w2_label: 'Portofolio',
-                w2_sub: 'Proyek & Sistem Terbangun',
-                w3_label: 'Fokus & Kompetensi Utama',
-                w3_text: 'Analisis Data Kuantitatif (Statistik Non-Parametrik), Pengembangan Sistem Luau/Roblox, Utilitas Python & Windows, serta Pipeline Video Remotion.',
-                works_eyebrow: 'Rekam Jejak Karya',
-                works_title: 'Karya & Proyek Terpilih',
-                works_subtitle: 'Klik kartu proyek mana pun untuk melihat latar belakang, fitur utama, dan pendekatan teknis yang digunakan.',
-                cat_all: 'Semua (10)',
-                cat_roblox: 'Roblox & Komunitas',
-                cat_desktop: 'Aplikasi & Otomasi',
-                cat_video: 'Video & Motion',
-                cat_research: 'Riset & Tulisan',
-                cv_eyebrow: 'Dokumen Profesional',
-                cv_title: 'Curriculum Vitae (CV)',
-                cv_print_btn: 'Cetak / Simpan CV (PDF)',
-                cv_headline: 'Fresh Graduate S-1 Matematika (2026) • Digital Creator & AI-Assisted Developer',
-                cv_sec_summary: 'Ringkasan Profesional',
-                cv_summary_body: 'Lulusan Sarjana Matematika (2026) dari Universitas Islam As-Syafi\'iyah dengan kekuatan pada analisis statistik kuantitatif (uji non-parametrik, pengolahan data survei) serta pengembangan perangkat lunak, sistem game Roblox, dan pipeline multimedia berbasis AI-assisted engineering. Terbiasa membangun solusi digital dari nol hingga siap pakai secara mandiri maupun kolaboratif dalam komunitas.',
-                cv_sec_edu: 'Riwayat Pendidikan',
-                cv_edu_uia_deg: 'S-1 Matematika, Fakultas Sains dan Teknologi',
-                cv_edu_uia_thesis: 'Judul Skripsi: "Analisis Partisipasi Interaksi Sosial pada Komunitas Virtual Roblox (Pulau Indo) Menggunakan Uji Kruskal-Wallis" (61 responden).',
-                cv_edu_smk: 'Pendidikan Menengah Kejuruan',
-                cv_edu_smp: 'Pendidikan Menengah Pertama',
-                cv_edu_sd: 'Pendidikan Dasar',
-                cv_sec_exp: 'Pengalaman Proyek & Kreasi Mandiri (2025 – 2026)',
-                cv_exp1_title: 'Pengembang Sistem & Map Roblox (Renjana Studio / Kiyubi Studio / IniInu)',
-                cv_exp1_b1: 'Merancang lingkungan sosial interaktif (Pulau Indo, Delulu, Angkringan Party 18+, ENGENE) beserta tata cahaya panggung, audio tersinkronisasi, dan sistem catalog try-on.',
-                cv_exp1_b2: 'Membangun integrasi webhook donasi Saweria & SociaBuzz via Google Apps Script serta trigger gift TikTok Live ke leaderboard Roblox real-time.',
-                cv_exp1_b3: 'Mengoordinasikan penyelenggaraan acara komunitas virtual Grand Opening Delulu (16 Agu 2026) dan ENGENE (7 Nov 2026).',
-                cv_exp2_title: 'Pembangun Utilitas Desktop & Pipeline Video Otomatis',
-                cv_exp2_b1: 'Mengembangkan AutoClipperinu.exe untuk pemotongan video otomatis dan sinkronisasi subtitle di Windows, dikemas dengan Inno Setup.',
-                cv_exp2_b2: 'Membangun pipeline rendering tipografi kinetik dan animasi 2D/3D lokal berbasis Remotion, React, Three.js, Express, dan FFmpeg.',
-                cv_exp2_b3: 'Membuat utilitas Python HTTP bridge (Inu Export Selection .rbxm) serta plugin Open Cloud DataStore untuk Roblox Studio.',
-                cv_exp3_title: 'Penulis Konten Digital & Peneliti Komunitas Virtual',
-                cv_exp3_b1: 'Menerbitkan artikel profil di Kumparan.com berjudul "Mengenal Lebih Dekat Muhammad Ibnu Sabil: Kreator Digital dan Pengembang Game" (September 2026).',
-                cv_exp3_b2: 'Menyusun naskah publikasi jurnal ilmiah berdasarkan riset kuantitatif interaksi sosial pada komunitas virtual Roblox.',
-                cv_sec_skills: 'Kompetensi & Keahlian',
-                cv_sk1_title: 'Analisis Data & Matematika',
-                cv_sk2_title: 'Pengembangan & AI-Assisted Engineering',
-                cv_sk3_title: 'Soft Skills & Operasional',
-                res_eyebrow: 'Karya Tulis & Ilmiah',
-                res_title: 'Riset & Publikasi',
-                res_thesis_desc: 'Penelitian kuantitatif terhadap 61 responden aktif komunitas Pulau Indo untuk menguji signifikansi perbedaan tingkat partisipasi interaksi sosial menggunakan uji non-parametrik Kruskal-Wallis serta uji lanjut Mann-Whitney U dengan koreksi Bonferroni. Saat ini dalam proses penyusunan naskah publikasi jurnal ilmiah.',
-                res_kumparan_desc: 'Artikel profil yang diterbitkan di Kumparan.com pada September 2026, mengulas perjalanan kreatif dalam menggabungkan latar belakang studi Matematika dengan pengembangan dunia virtual Roblox serta alat bantu digital kreatif.',
-                cnt_eyebrow: 'Kontak & Peluang',
-                cnt_title: 'Terbuka untuk Diskusi & Peluang Kerja',
-                cnt_desc: 'Terbuka untuk peluang kerja entry-level di bidang Data Analysis, IT / Software Support, Game / Community Operations, maupun kolaborasi pengembangan proyek digital.',
-                cnt_avail: 'Fresh Graduate S-1 Matematika (2026) — Siap Bekerja',
-                cnt_copy_lbl: 'Salin cepat informasi kontak / profil:',
-                form_title: 'Kirim Pesan Langsung',
-                form_name: 'Nama / Instansi',
-                form_contact: 'Email / WhatsApp / LinkedIn',
-                form_topic: 'Topik',
-                form_msg: 'Pesan',
-                form_submit: 'Kirim Pesan',
-                card_detail: 'Lihat Detail'
-            },
-            en: {
-                nav_summary: 'Summary',
-                nav_works: 'Works & Projects',
-                nav_cv: 'Curriculum Vitae (CV)',
-                nav_research: 'Research & Writing',
-                nav_contact: 'Contact',
-                nav_print: 'Print / PDF CV',
-                hero_pill: 'B.Sc. Mathematics Graduate (2026) • Open to Work & Collaborations',
-                hero_subtitle: 'Bachelor of Mathematics (S.Mat) • Digital Creator & Virtual Systems Builder',
-                hero_bio: 'B.Sc. Mathematics graduate from Universitas Islam As-Syafi\'iyah (2026) combining quantitative analysis with practical software development through AI-assisted engineering. Experienced in building interactive social environments on Roblox, Windows desktop utilities, programmatic video animation pipelines, and virtual community research.',
-                btn_view_cv: 'View Full CV',
-                btn_explore_works: 'Explore 10 Works',
-                w1_label: 'Location & Status',
-                w1_sub: 'B.Sc. Mathematics • 2026',
-                w2_label: 'Portfolio',
-                w2_sub: 'Projects & Systems Built',
-                w3_label: 'Core Focus & Competencies',
-                w3_text: 'Quantitative Data Analysis (Non-Parametric Statistics), Luau/Roblox Systems Development, Python & Windows Utilities, and Remotion Video Pipelines.',
-                works_eyebrow: 'Project Archive',
-                works_title: 'Selected Works & Projects',
-                works_subtitle: 'Click any project card to inspect its background, core features, and technical approach.',
-                cat_all: 'All (10)',
-                cat_roblox: 'Roblox & Community',
-                cat_desktop: 'Apps & Automation',
-                cat_video: 'Video & Motion',
-                cat_research: 'Research & Writing',
-                cv_eyebrow: 'Professional Document',
-                cv_title: 'Curriculum Vitae (CV)',
-                cv_print_btn: 'Print / Save CV (PDF)',
-                cv_headline: 'Fresh Graduate B.Sc. Mathematics (2026) • Digital Creator & AI-Assisted Developer',
-                cv_sec_summary: 'Professional Summary',
-                cv_summary_body: 'Bachelor of Mathematics graduate (2026) from Universitas Islam As-Syafi\'iyah with strengths in quantitative statistical analysis (non-parametric testing, survey data processing) alongside software development, Roblox game systems, and multimedia pipelines built with AI-assisted engineering. Accustomed to building end-to-end digital solutions both independently and collaboratively within communities.',
-                cv_sec_edu: 'Education',
-                cv_edu_uia_deg: 'B.Sc. in Mathematics, Faculty of Science and Technology',
-                cv_edu_uia_thesis: 'Thesis Title: "Analysis of Social Interaction Participation in the Roblox Virtual Community (Pulau Indo) Using the Kruskal-Wallis Test" (61 respondents).',
-                cv_edu_smk: 'Vocational High School',
-                cv_edu_smp: 'Junior High School',
-                cv_edu_sd: 'Elementary School',
-                cv_sec_exp: 'Project & Independent Creation Experience (2025 – 2026)',
-                cv_exp1_title: 'Roblox Systems & Map Developer (Renjana Studio / Kiyubi Studio / IniInu)',
-                cv_exp1_b1: 'Designed interactive social environments (Pulau Indo, Delulu, Angkringan Party 18+, ENGENE) featuring stage lighting, synchronized audio, and catalog try-on systems.',
-                cv_exp1_b2: 'Built Saweria & SociaBuzz donation webhook integrations via Google Apps Script and TikTok Live gift triggers into real-time Roblox leaderboards.',
-                cv_exp1_b3: 'Coordinated virtual community events including the Grand Opening of Delulu (Aug 16, 2026) and ENGENE (Nov 7, 2026).',
-                cv_exp2_title: 'Desktop Utilities & Automated Video Pipeline Builder',
-                cv_exp2_b1: 'Developed AutoClipperinu.exe for automated video clipping and subtitle synchronization on Windows, packaged with Inno Setup.',
-                cv_exp2_b2: 'Built a local 2D/3D kinetic typography and animation rendering pipeline powered by Remotion, React, Three.js, Express, and FFmpeg.',
-                cv_exp2_b3: 'Created a Python HTTP bridge utility (Inu Export Selection .rbxm) and Open Cloud DataStore plugins for Roblox Studio.',
-                cv_exp3_title: 'Digital Content Writer & Virtual Community Researcher',
-                cv_exp3_b1: 'Published a feature profile on Kumparan.com titled "Mengenal Lebih Dekat Muhammad Ibnu Sabil: Kreator Digital dan Pengembang Game" (September 2026).',
-                cv_exp3_b2: 'Preparing a scientific journal manuscript based on quantitative social interaction research in a Roblox virtual community.',
-                cv_sec_skills: 'Competencies & Skills',
-                cv_sk1_title: 'Data Analysis & Mathematics',
-                cv_sk2_title: 'Development & AI-Assisted Engineering',
-                cv_sk3_title: 'Soft Skills & Operations',
-                res_eyebrow: 'Academic & Media Writing',
-                res_title: 'Research & Publications',
-                res_thesis_desc: 'Quantitative study of 61 active Pulau Indo community respondents testing differences in social interaction participation using the non-parametric Kruskal-Wallis test and post-hoc Mann-Whitney U tests with Bonferroni correction. Currently preparing the manuscript for academic journal publication.',
-                res_kumparan_desc: 'Profile article published on Kumparan.com in September 2026, chronicling the journey of combining a Mathematics background with Roblox virtual world development and creative digital tools.',
-                cnt_eyebrow: 'Contact & Opportunities',
-                cnt_title: 'Open to Discussion & Career Opportunities',
-                cnt_desc: 'Open to entry-level roles in Data Analysis, IT / Software Support, Game / Community Operations, as well as digital project collaborations.',
-                cnt_avail: 'Fresh Graduate B.Sc. Mathematics (2026) — Available for Work',
-                cnt_copy_lbl: 'Quick-copy contact / profile info:',
-                form_title: 'Send a Direct Message',
-                form_name: 'Name / Organization',
-                form_contact: 'Email / WhatsApp / LinkedIn',
-                form_topic: 'Topic',
-                form_msg: 'Message',
-                form_submit: 'Send Message',
-                card_detail: 'Inspect Details'
-            }
-        };
-
         function getCatName(cat) {
             const map = {
-                roblox: lang === 'id' ? 'Roblox & Komunitas' : 'Roblox & Community',
-                desktop: lang === 'id' ? 'Aplikasi & Otomasi' : 'Apps & Automation',
-                video: lang === 'id' ? 'Video & Motion' : 'Video & Motion',
-                research: lang === 'id' ? 'Riset & Tulisan' : 'Research & Writing'
+                desktop: 'Aplikasi & Desktop',
+                video: 'Video & Motion',
+                roblox: 'Roblox & Komunitas',
+                research: 'Riset & Publikasi'
             };
             return map[cat] || cat;
         }
@@ -1346,11 +1162,11 @@
                         </div>
 
                         <h3 class="text-base sm:text-lg font-bold text-ink-primary leading-snug mb-2">
-                            ${item.title[lang]}
+                            ${item.title}
                         </h3>
 
                         <p class="text-xs sm:text-sm text-ink-secondary leading-relaxed mb-5">
-                            ${item.summary[lang]}
+                            ${item.summary}
                         </p>
                     </div>
 
@@ -1363,7 +1179,7 @@
                         </div>
 
                         <div class="pt-3 border-t border-ink-divider flex items-center justify-between text-xs font-semibold text-ink-primary">
-                            <span>${dictionary[lang].card_detail}</span>
+                            <span>Lihat Detail</span>
                             <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
                         </div>
                     </div>
@@ -1391,15 +1207,10 @@
 
             document.getElementById('mCategory').textContent = getCatName(item.category);
             document.getElementById('mYear').textContent = item.year;
-            document.getElementById('mTitle').textContent = item.title[lang];
-            document.getElementById('mBackground').textContent = item.background[lang];
+            document.getElementById('mTitle').textContent = item.title;
+            document.getElementById('mBackground').textContent = item.background;
 
-            document.getElementById('mLblBg').textContent = lang === 'id' ? 'Latar Belakang Proyek' : 'Project Background';
-            document.getElementById('mLblFeat').textContent = lang === 'id' ? 'Fitur Utama' : 'Key Features';
-            document.getElementById('mLblTech').textContent = lang === 'id' ? 'Teknologi & Pendekatan' : 'Technologies & Approach';
-            document.getElementById('mCloseBtn').textContent = lang === 'id' ? 'Tutup' : 'Close';
-
-            document.getElementById('mFeatures').innerHTML = item.features[lang].map(f => `
+            document.getElementById('mFeatures').innerHTML = item.features.map(f => `
                 <li class="flex items-start gap-2">
                     <i data-lucide="check" class="w-4 h-4 text-ink-primary shrink-0 mt-0.5"></i>
                     <span>${f}</span>
@@ -1433,21 +1244,6 @@
             lucide.createIcons();
         }
 
-        function toggleLang() {
-            lang = lang === 'id' ? 'en' : 'id';
-            document.getElementById('langLabel').textContent = lang.toUpperCase();
-            document.documentElement.lang = lang;
-
-            document.querySelectorAll('[data-i18n]').forEach(el => {
-                const key = el.getAttribute('data-i18n');
-                if (dictionary[lang][key]) {
-                    el.textContent = dictionary[lang][key];
-                }
-            });
-
-            renderWorks();
-        }
-
         function printCV() {
             window.print();
         }
@@ -1461,7 +1257,7 @@
             ta.select();
             try {
                 document.execCommand('copy');
-                showToast(lang === 'id' ? `${label} disalin: ${text}` : `${label} copied: ${text}`);
+                showToast(`${label} disalin ke clipboard.`);
             } catch (e) {
                 showToast(text);
             }
@@ -1472,11 +1268,7 @@
             e.preventDefault();
             const name = document.getElementById('senderName').value;
             e.target.reset();
-            showToast(
-                lang === 'id'
-                    ? `Terima kasih ${name}, pesan Anda telah dicatat.`
-                    : `Thank you ${name}, your message has been recorded.`
-            );
+            showToast(`Terima kasih ${name}, pesan Anda telah dicatat.`);
         }
 
         let toastTimeout;
@@ -1489,7 +1281,7 @@
             toastTimeout = setTimeout(() => {
                 toast.classList.add('hidden');
                 toast.classList.remove('flex');
-            }, 3500);
+            }, 3800);
         }
 
         function toggleMobileNav() {
@@ -1500,6 +1292,167 @@
             document.getElementById('mobileNavMenu').classList.add('hidden');
         }
 
+        // =========================================================
+        // FLOATING LIQUID GLASS MUSIC PILL LOGIC (Bgm.mp3)
+        // =========================================================
+        const audioEl = document.getElementById('bgm-audio');
+        const musicPillContainer = document.getElementById('musicPillContainer');
+        const musicDetailsPanel = document.getElementById('musicDetailsPanel');
+        const musicPlayIcon = document.getElementById('musicPlayIcon');
+        const musicMuteBtn = document.getElementById('musicMuteBtn');
+        const musicMuteIcon = document.getElementById('musicMuteIcon');
+        const musicCollapseIcon = document.getElementById('musicCollapseIcon');
+        const musicProgressFill = document.getElementById('musicProgressFill');
+        const musicSeekBar = document.getElementById('musicSeekBar');
+        const musicTimeDisplay = document.getElementById('musicTimeDisplay');
+        const musicArtistSubtitle = document.getElementById('musicArtistSubtitle');
+
+        let isMusicCollapsed = false;
+        let audioLoadFailed = false;
+
+        // Default volume nyaman 45%
+        audioEl.volume = 0.45;
+
+        function formatTime(sec) {
+            if (!isFinite(sec) || isNaN(sec) || sec < 0) return '0:00';
+            const m = Math.floor(sec / 60);
+            const s = Math.floor(sec % 60);
+            return `${m}:${s < 10 ? '0' : ''}${s}`;
+        }
+
+        function syncPlayStateUI(isPlaying) {
+            if (isPlaying) {
+                musicPillContainer.classList.add('music-playing');
+                musicPlayIcon.setAttribute('data-lucide', 'pause');
+                musicPlayIcon.classList.remove('ml-0.5');
+            } else {
+                musicPillContainer.classList.remove('music-playing');
+                musicPlayIcon.setAttribute('data-lucide', 'play');
+                musicPlayIcon.classList.add('ml-0.5');
+            }
+            lucide.createIcons();
+        }
+
+        function togglePlayMusic() {
+            if (audioLoadFailed && audioEl.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) {
+                showToast('File Bgm.mp3 belum terdeteksi di folder lokal. Pastikan Bgm.mp3 sudah diunggah sejajar dengan index.html.');
+                return;
+            }
+
+            if (audioEl.paused) {
+                audioEl.volume = 0.45;
+                const playPromise = audioEl.play();
+                if (playPromise !== undefined) {
+                    playPromise
+                        .then(() => {
+                            audioLoadFailed = false;
+                            syncPlayStateUI(true);
+                        })
+                        .catch(() => {
+                            syncPlayStateUI(false);
+                            showToast('File Bgm.mp3 belum ditemukan atau diblokir browser. Pastikan file Bgm.mp3 ada di repository.');
+                        });
+                }
+            } else {
+                audioEl.pause();
+                syncPlayStateUI(false);
+            }
+        }
+
+        function toggleMuteMusic() {
+            audioEl.muted = !audioEl.muted;
+            musicMuteIcon.setAttribute('data-lucide', audioEl.muted ? 'volume-x' : 'volume-2');
+            lucide.createIcons();
+        }
+
+        function toggleCollapseMusic() {
+            isMusicCollapsed = !isMusicCollapsed;
+            if (isMusicCollapsed) {
+                musicDetailsPanel.classList.add('hidden');
+                musicMuteBtn.classList.add('hidden');
+                musicCollapseIcon.setAttribute('data-lucide', 'chevron-left');
+            } else {
+                musicDetailsPanel.classList.remove('hidden');
+                musicMuteBtn.classList.remove('hidden');
+                musicCollapseIcon.setAttribute('data-lucide', 'chevron-right');
+            }
+            lucide.createIcons();
+        }
+
+        // Update progress & durasi saat lagu berjalan
+        audioEl.addEventListener('loadedmetadata', () => {
+            audioLoadFailed = false;
+            musicArtistSubtitle.textContent = 'CAS';
+            musicTimeDisplay.textContent = `0:00 / ${formatTime(audioEl.duration)}`;
+        });
+
+        audioEl.addEventListener('timeupdate', () => {
+            const dur = audioEl.duration || 0;
+            const cur = audioEl.currentTime || 0;
+            const pct = dur > 0 ? Math.min(100, (cur / dur) * 100) : 0;
+            musicProgressFill.style.width = `${pct}%`;
+            musicSeekBar.setAttribute('aria-valuenow', Math.round(pct));
+            musicTimeDisplay.textContent = `${formatTime(cur)} / ${formatTime(dur)}`;
+        });
+
+        audioEl.addEventListener('play', () => syncPlayStateUI(true));
+        audioEl.addEventListener('pause', () => syncPlayStateUI(false));
+
+        // Penanganan error ramah jika Bgm.mp3 belum ada saat pratinjau lokal
+        audioEl.addEventListener('error', () => {
+            audioLoadFailed = true;
+            syncPlayStateUI(false);
+            musicArtistSubtitle.textContent = 'CAS • Menunggu Bgm.mp3';
+        });
+
+        // Seek interaktif (klik & geser pada progress bar)
+        function seekAudioFromClientX(clientX) {
+            const rect = musicSeekBar.getBoundingClientRect();
+            if (!rect.width || !isFinite(audioEl.duration) || audioEl.duration <= 0) return;
+            const ratio = Math.max(0, Math.min(1, (clientX - rect.left) / rect.width));
+            audioEl.currentTime = ratio * audioEl.duration;
+        }
+
+        let isSeeking = false;
+        musicSeekBar.addEventListener('mousedown', (e) => {
+            isSeeking = true;
+            seekAudioFromClientX(e.clientX);
+        });
+        window.addEventListener('mousemove', (e) => {
+            if (isSeeking) seekAudioFromClientX(e.clientX);
+        });
+        window.addEventListener('mouseup', () => {
+            isSeeking = false;
+        });
+
+        musicSeekBar.addEventListener('touchstart', (e) => {
+            if (e.touches && e.touches[0]) {
+                isSeeking = true;
+                seekAudioFromClientX(e.touches[0].clientX);
+            }
+        }, { passive: true });
+        musicSeekBar.addEventListener('touchmove', (e) => {
+            if (isSeeking && e.touches && e.touches[0]) {
+                seekAudioFromClientX(e.touches[0].clientX);
+            }
+        }, { passive: true });
+        musicSeekBar.addEventListener('touchend', () => {
+            isSeeking = false;
+        });
+
+        // Soft-autoplay jika browser mengizinkan; jika diblokir, tetap sinkron pada state Pause
+        function trySoftAutoplay() {
+            audioEl.volume = 0.45;
+            const p = audioEl.play();
+            if (p !== undefined) {
+                p.then(() => {
+                    syncPlayStateUI(true);
+                }).catch(() => {
+                    syncPlayStateUI(false);
+                });
+            }
+        }
+
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') closeModal();
         });
@@ -1507,7 +1460,9 @@
         window.addEventListener('DOMContentLoaded', () => {
             renderWorks();
             lucide.createIcons();
+            trySoftAutoplay();
         });
     </script>
 </body>
 </html>
+```
